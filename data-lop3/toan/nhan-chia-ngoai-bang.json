@@ -798,6 +798,186 @@
         "source": "bo-tro-tuan11-13-20261121",
         "id": "toan_nhan-chia-ngoai-bang_q046",
         "stage": 2
+      },
+      {
+        "q": "Trong phép chia 27 : 4, số dư lớn nhất có thể là bao nhiêu?",
+        "choices": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ],
+        "a": 2,
+        "hint": "Số dư luôn nhỏ hơn số chia. Chia cho 4 thì các số dư có thể là 0, 1, 2, 3.",
+        "explain": "Số dư phải bé hơn số chia 4, nên lớn nhất là 3. Ví dụ 27 : 4 = 6 (dư 3).",
+        "difficulty": 2,
+        "skill": "chia-du-so-du-lon-nhat",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q047",
+        "stage": 2
+      },
+      {
+        "q": "Có 35 quả cam, mỗi túi xếp 6 quả. Xếp được nhiều nhất bao nhiêu túi đầy?",
+        "choices": [
+          "7",
+          "6",
+          "5",
+          "35"
+        ],
+        "a": 2,
+        "hint": "Mỗi túi đầy có 6 quả. Hãy lấy 35 chia cho 6 xem được mấy lần 6.",
+        "explain": "35 : 6 = 5 (dư 5). Xếp được 5 túi đầy, còn dư 5 quả.",
+        "difficulty": 2,
+        "skill": "chia-du-thuc-te",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q048",
+        "stage": 2
+      },
+      {
+        "q": "Phép chia 45 : 7 có thương và số dư là:",
+        "choices": [
+          "6 dư 3",
+          "6 dư 4",
+          "5 dư 10",
+          "7 dư 4"
+        ],
+        "a": 0,
+        "hint": "Tìm số 7 nhân với thương sao cho gần 45 nhưng không vượt quá 45.",
+        "explain": "7 × 6 = 42, 45 − 42 = 3. Vậy 45 : 7 = 6 (dư 3).",
+        "difficulty": 2,
+        "skill": "chia-du-tinh",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q049",
+        "stage": 2
+      },
+      {
+        "q": "Số nào chia cho 5 được thương 8 và số dư lớn nhất có thể?",
+        "choices": [
+          "40",
+          "44",
+          "45",
+          "48"
+        ],
+        "a": 1,
+        "hint": "Số dư lớn nhất khi chia cho 5 là bao nhiêu? Số bị chia = thương × số chia + số dư.",
+        "explain": "Số dư lớn nhất là 4. Số đó = 8 × 5 + 4 = 44. Thử lại: 44 : 5 = 8 (dư 4).",
+        "difficulty": 2,
+        "skill": "chia-du-tim-so-bi-chia",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q050",
+        "stage": 2
+      },
+      {
+        "q": "Một số chia cho 6 được thương 9 và số dư 5. Số đó là:",
+        "choices": [
+          "54",
+          "65",
+          "59",
+          "60"
+        ],
+        "a": 2,
+        "hint": "Số bị chia = thương × số chia + số dư.",
+        "explain": "Số đó = 9 × 6 + 5 = 59. Thử lại: 59 : 6 = 9 (dư 5).",
+        "difficulty": 2,
+        "skill": "chia-du-tim-so-bi-chia",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q051",
+        "stage": 2
+      },
+      {
+        "q": "Chia 50 cho 8, số dư là:",
+        "choices": [
+          "6",
+          "8",
+          "0",
+          "2"
+        ],
+        "a": 3,
+        "hint": "Tìm thương trước: 8 nhân với bao nhiêu thì gần 50 nhất mà không vượt quá 50?",
+        "explain": "8 × 6 = 48, 50 − 48 = 2. Số dư là 2.",
+        "difficulty": 2,
+        "skill": "chia-du-tinh",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q052",
+        "stage": 2
+      },
+      {
+        "q": "Có 28 chiếc bánh, xếp vào hộp, mỗi hộp đựng 5 chiếc. Cần ít nhất bao nhiêu hộp để đựng hết bánh?",
+        "choices": [
+          "6",
+          "5",
+          "4",
+          "28"
+        ],
+        "a": 0,
+        "hint": "Nếu còn dư bánh sau khi xếp đầy các hộp thì phải thêm một hộp nữa.",
+        "explain": "28 : 5 = 5 (dư 3). Còn 3 chiếc, cần thêm 1 hộp → 6 hộp.",
+        "difficulty": 2,
+        "skill": "chia-du-thuc-te",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q053",
+        "stage": 2
+      },
+      {
+        "q": "Trong phép chia có dư, số bị chia là 40 và số chia là 7. Thương và số dư là:",
+        "choices": [
+          "5 dư 5",
+          "6 dư 4",
+          "5 dư 4",
+          "7 dư 5"
+        ],
+        "a": 0,
+        "hint": "Thử 7 nhân với 5, 6, rồi xem số dư còn lại bao nhiêu.",
+        "explain": "7 × 5 = 35, 40 − 35 = 5. Số dư 5 bé hơn số chia 7 nên đúng: 40 : 7 = 5 (dư 5).",
+        "difficulty": 2,
+        "skill": "chia-du-tinh",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q054",
+        "stage": 2
+      },
+      {
+        "q": "Số nào chia cho 3 được thương 12 và số dư là 2?",
+        "choices": [
+          "36",
+          "39",
+          "14",
+          "38"
+        ],
+        "a": 3,
+        "hint": "Số bị chia = thương × số chia + số dư.",
+        "explain": "Số đó = 12 × 3 + 2 = 38. Thử lại: 38 : 3 = 12 (dư 2).",
+        "difficulty": 2,
+        "skill": "chia-du-tim-so-bi-chia",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q055",
+        "stage": 2
+      },
+      {
+        "q": "Chia đều 26 viên bi cho 4 bạn. Mỗi bạn được nhiều nhất bao nhiêu viên và còn thừa mấy viên?",
+        "choices": [
+          "4 viên, thừa 2 viên",
+          "6 viên, thừa 2 viên",
+          "6 viên, thừa 4 viên",
+          "7 viên, thừa 2 viên"
+        ],
+        "a": 1,
+        "hint": "Mỗi bạn được bao nhiêu viên thì 4 bạn lấy hết không quá 26 viên?",
+        "explain": "26 : 4 = 6 (dư 2). Mỗi bạn 6 viên, còn thừa 2 viên.",
+        "difficulty": 2,
+        "skill": "chia-du-thuc-te",
+        "unit": "toan_nhan-chia-ngoai-bang",
+        "source": "goc-chia-du-20261201",
+        "id": "toan_nhan-chia-ngoai-bang_q056",
+        "stage": 2
       }
     ]
   }
