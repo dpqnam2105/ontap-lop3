@@ -887,6 +887,176 @@
         "source": "claude-audit-20260924",
         "id": "toan_so-den-100000_q052",
         "stage": 4
+      },
+      {
+        "q": "Số 582 được đọc là:",
+        "choices": [
+          "năm trăm tám hai",
+          "năm tám mươi hai",
+          "năm trăm tám mươi hai",
+          "năm trăm hai mươi tám"
+        ],
+        "a": 2,
+        "hint": "Đọc từ trái sang phải: hàng trăm, rồi hàng chục, rồi hàng đơn vị. Chú ý chữ \"mươi\" của hàng chục.",
+        "difficulty": 1,
+        "skill": "read-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q053",
+        "stage": 1
+      },
+      {
+        "q": "Số 614 được đọc là:",
+        "choices": [
+          "sáu trăm mười bốn",
+          "sáu trăm một bốn",
+          "sáu một bốn",
+          "sáu trăm bốn mươi mốt"
+        ],
+        "a": 0,
+        "hint": "Hàng trăm là 6, hàng chục là 1, hàng đơn vị là 4. Chữ \"mười\" đứng cho số 1 ở hàng chục.",
+        "difficulty": 1,
+        "skill": "read-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q054",
+        "stage": 1
+      },
+      {
+        "q": "Số «ba trăm linh năm» viết là:",
+        "choices": [
+          "350",
+          "3005",
+          "035",
+          "305"
+        ],
+        "a": 3,
+        "hint": "\"Linh\" báo hiệu hàng chục bằng 0. Viết 3 trăm, 0 chục, 5 đơn vị.",
+        "difficulty": 1,
+        "skill": "write-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q055",
+        "stage": 1
+      },
+      {
+        "q": "Số «bảy trăm hai mươi» viết là:",
+        "choices": [
+          "702",
+          "27",
+          "7020",
+          "720"
+        ],
+        "a": 3,
+        "hint": "Bảy trăm là 7 hàng trăm. Hai mươi là 2 hàng chục, không có đơn vị.",
+        "difficulty": 1,
+        "skill": "write-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q056",
+        "stage": 1
+      },
+      {
+        "q": "Điền dấu thích hợp: 456 ... 465",
+        "choices": [
+          "<",
+          "=",
+          ">",
+          "+"
+        ],
+        "a": 0,
+        "hint": "So sánh từng chữ số từ hàng trăm: hàng trăm bằng nhau (4), hàng chục 5 và 6, 5 bé hơn 6.",
+        "difficulty": 1,
+        "skill": "compare-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q057",
+        "stage": 1
+      },
+      {
+        "q": "Điền dấu thích hợp: 830 ... 803",
+        "choices": [
+          "<",
+          "=",
+          ">",
+          "+"
+        ],
+        "a": 2,
+        "hint": "Hàng trăm đều là 8. Hàng chục: 3 và 0, 3 lớn hơn 0 nên 830 lớn hơn 803.",
+        "difficulty": 1,
+        "skill": "compare-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q058",
+        "stage": 1
+      },
+      {
+        "q": "Trong các số 348, 384, 438, 843, số lớn nhất là:",
+        "choices": [
+          "348",
+          "384",
+          "438",
+          "843"
+        ],
+        "a": 3,
+        "hint": "Số nào có hàng trăm lớn nhất thì lớn nhất. Hàng trăm lớn nhất là 8.",
+        "difficulty": 1,
+        "skill": "compare-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q059",
+        "stage": 1
+      },
+      {
+        "q": "Trong các số 905, 509, 590, 950, số bé nhất là:",
+        "choices": [
+          "905",
+          "509",
+          "590",
+          "950"
+        ],
+        "a": 1,
+        "hint": "Số nào có hàng trăm bé nhất thì bé nhất. Hàng trăm bé nhất là 5, rồi so hàng chục.",
+        "difficulty": 1,
+        "skill": "compare-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q060",
+        "stage": 1
+      },
+      {
+        "q": "Số liền sau của 699 là:",
+        "choices": [
+          "698",
+          "700",
+          "710",
+          "690"
+        ],
+        "a": 1,
+        "hint": "Số liền sau hơn số đã cho đúng 1 đơn vị. Thêm 1 vào 699.",
+        "difficulty": 1,
+        "skill": "successor-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q061",
+        "stage": 1
+      },
+      {
+        "q": "Số liền trước của 500 là:",
+        "choices": [
+          "499",
+          "501",
+          "510",
+          "490"
+        ],
+        "a": 0,
+        "hint": "Số liền trước bé hơn số đã cho đúng 1 đơn vị. Bớt 1 ở 500.",
+        "difficulty": 1,
+        "skill": "successor-number",
+        "unit": "so-den-100000",
+        "source": "goc",
+        "id": "toan_so-den-100000_q062",
+        "stage": 1
       }
     ]
   }
