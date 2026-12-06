@@ -7,6 +7,9 @@ Ghi lại mỗi lần thêm/sửa câu hỏi. Mới nhất ở trên cùng.
 ---
 
 
+## 2026-12-06 (Claude — ôn thi HK1 theo đề cương trường; chờ Codex rà)
+- toan / so-den-100000 — +10 (q053–q062, GĐ1): đọc và viết số có ba chữ số, so sánh, số lớn nhất/bé nhất, số liền trước/sau. 52 → 62. Đáp án A/B/C/D: 3/2/2/3.
+
 ## 2026-12-01 (Claude — chia có dư, tham khảo dạng bài Eduten/Bebras; chờ Codex rà)
 - toan / nhan-chia-ngoai-bang — +10 (q047–q056, GĐ2): số dư lớn nhất, thương và số dư, tìm số bị chia khi có dư, bài chia đều có thừa. 46 → 56. Đáp án A/B/C/D: 16/13/14/13.
 
