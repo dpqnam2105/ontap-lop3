@@ -1208,7 +1208,7 @@
         "hint": "\"Bớt đi 6 đơn vị\" là lấy đi 6, không phải giảm đi 6 lần.",
         "explain": "Bớt đi 6 đơn vị là trừ 6: 48 − 6 = 42. Giảm đi 6 lần mới là 48 : 6 = 8.",
         "difficulty": 2,
-        "skill": "times-less",
+        "skill": "subtract",
         "theoryId": "toan-gap-giam",
         "unit": "toan_on-thi-cuoi-hk1",
         "source": "on-thi-cuoi-hk1-bo-sung-20261222",
