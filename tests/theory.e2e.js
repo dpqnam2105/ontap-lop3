@@ -25,7 +25,8 @@ const root=path.resolve(__dirname,'..');
 
  // Mọi id trong dữ liệu lý thuyết trỏ tới câu có thật; mỗi bài có câu luyện đã qua cổng duyệt.
  const audit=await page.evaluate(()=>{const s=App.allData.subjects.find(x=>x.id==='tieng-anh'),ids=new Set();s.topics.forEach(t=>t.questions.forEach(q=>ids.add(q.id)));
-  const t=App.allData.subjects.find(x=>x.id==='toan');App.setStageSetting(t,5,false);t.topics.forEach(tp=>(tp.questions||[]).forEach(q=>ids.add(q.id)));
+  const t=App.allData.subjects.find(x=>x.id==='toan');App.setStageSetting(t,5,false);App.setStageSetting(s,2,false); // quá khứ đơn: NIK3 Unit 3–4 = GĐ2
+  t.topics.forEach(tp=>(tp.questions||[]).forEach(q=>ids.add(q.id)));
   const d=Theory._cache.lop3;return d.lessons.map(l=>({id:l.id,missing:(l.questionIds||[]).filter(i=>!ids.has(i)),n:Theory._hits(l).hits.length,grouped:d.subjects.some(x=>x.id===l.subject&&x.groups.some(g=>g.lessons.includes(l.id)))}));});
  const MIN_PRACTICE={'toan-day-so-tong':2}; // bài mới có ít câu trong kho
  console.log('practice', audit.map(a=>a.id+':'+a.n).join(' '));
@@ -57,7 +58,7 @@ const root=path.resolve(__dirname,'..');
   await page.locator('[data-th="list"]').first().click();
   assert.equal(await page.locator('.th-tab.active').textContent(),'🔢 Toán','quay lại vẫn ở tab Toán');
   await page.locator('.th-tab[data-id="tieng-anh"]').click();
-  assert.equal(await page.locator('.th-card').count(),6);
+  assert.equal(await page.locator('.th-card').count(),9);
   if(width!==320)await page.locator('#screenTheory').screenshot({path:path.join(out,'list-'+width+'.png')});
   await page.locator('.th-card[data-id="en-do-does"]').click();
   assert.match(await page.locator('.th-lesson h2').textContent(),/Do \/ Does/);

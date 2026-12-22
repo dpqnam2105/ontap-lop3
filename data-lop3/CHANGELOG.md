@@ -6,6 +6,10 @@ Ghi lại mỗi lần thêm/sửa câu hỏi. Mới nhất ở trên cùng.
 
 ---
 
+## 2026-12-22 (Claude — lý thuyết Tiếng Anh quá khứ đơn; chờ Codex rà)
+- data/theory — nhóm mới "Quá khứ đơn" (tab Tiếng Anh, đầu danh sách), 3 bài: thêm -ed (4 cách viết), 60 động từ bất quy tắc theo danh sách cô (bảng động từ – quá khứ – nghĩa), phủ định didn't và câu hỏi Did…? / Wh- did…? / was–were. Nối câu luyện qua skill past-ed, past-time (35 câu), past-irregular (84), past-negative (15). Không thêm câu hỏi mới.
+- Kho chưa có câu luyện câu hỏi Did…? / Wh- did…?: bài thứ 3 hiện chỉ luyện phần didn't.
+
 ## 2026-12-22 (Claude — bổ sung ôn thi cuối HK1 theo đối chiếu của Codex; chờ Codex rà)
 - toan / on-thi-cuoi-hk1 — +14 (q055–q068, GĐ3), source on-thi-cuoi-hk1-bo-sung-20261222: sắp xếp 4 số có ba chữ số ×4, tìm số chưa biết khi một vế là biểu thức ×4, phân biệt "bớt … đơn vị" và "giảm … lần" ×2, "cần ít nhất" khi chia hết ×2, dãy cách đều số có ba chữ số ×2. Ý tưởng dạng bài từ trang ôn của một phụ huynh lớp 3A (Codex đối chiếu); số liệu tự soạn, không lấy câu hay code bên đó. 54 → 68. Đáp án A/B/C/D: 16/18/16/18. Codex duyệt; q064 đổi skill sang subtract.
 

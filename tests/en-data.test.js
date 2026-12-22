@@ -313,7 +313,7 @@ BATCH_RULES['claude-mshoa-pt1-theory-20261119'] = {
     const positions = [0, 0, 0, 0]; qs.forEach(q => positions[q.a]++);
     if (Math.max(...positions) - Math.min(...positions) > 1) errs.push('PT1: vị trí đáp án lệch ' + positions);
     for (let period = 1; period <= 4; period++) if (qs.every((q, i) => q.a === qs[i % period].a)) errs.push('PT1: đáp án lặp chu kỳ ' + period);
-    for (const id of THEORY_IDS) if (!qs.some(q => q.theoryId === id)) errs.push('PT1: bài ' + id + ' chưa có câu');
+    for (const id of Object.keys(PT1_SKILL)) if (!qs.some(q => q.theoryId === id)) errs.push('PT1: bài ' + id + ' chưa có câu');
     const stems = new Set(); qs.forEach(q => { if (stems.has(q.q)) errs.push('PT1: trùng đề ' + q.q); stems.add(q.q); });
   }
 };

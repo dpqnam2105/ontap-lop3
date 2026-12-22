@@ -53,6 +53,14 @@
       "idPrefix": "en_",
       "groups": [
         {
+          "name": "Quá khứ đơn",
+          "lessons": [
+            "en-past-ed",
+            "en-past-irregular",
+            "en-past-didnt-did"
+          ]
+        },
+        {
           "name": "Các thì",
           "lessons": [
             "en-third-person-s",
@@ -1448,6 +1456,547 @@
       ],
       "subject": "toan",
       "skills": [],
+      "questionIds": []
+    },
+    {
+      "id": "en-past-ed",
+      "icon": "🕰️",
+      "title": "Quá khứ đơn: động từ có quy tắc (thêm -ed)",
+      "book": "NIK3 Unit 3–4 · Quá khứ đơn",
+      "rule": [
+        "Việc **đã xảy ra** (yesterday, last night, last week, two days ago…) thì động từ đổi sang **quá khứ**.",
+        "Động từ có quy tắc: **thêm -ed**. play → play**ed**, watch → watch**ed**, wash → wash**ed**.",
+        "Tận cùng **e**: chỉ thêm **-d**. smile → smile**d**, dance → dance**d**, like → like**d**.",
+        "Phụ âm + **y**: đổi y thành **i** rồi thêm -ed. study → stud**ied**, carry → carr**ied**. Nguyên âm + y thì giữ y: play → play**ed**, stay → stay**ed**.",
+        "Một nguyên âm + một phụ âm ở cuối (từ ngắn): **gấp đôi** phụ âm. stop → sto**pped**, shop → sho**pped**, plan → pla**nned**."
+      ],
+      "examples": [
+        "Yesterday I **played** football with my friends.",
+        "Last night my mom **cooked** dinner.",
+        "She **smiled** at me.",
+        "We **studied** English last Monday.",
+        "The bus **stopped** at the corner."
+      ],
+      "table": {
+        "title": "Bốn cách thêm -ed",
+        "head": [
+          "Động từ",
+          "Cách thêm",
+          "Quá khứ"
+        ],
+        "rows": [
+          [
+            "walk, watch, wash",
+            "thêm **-ed**",
+            "walk**ed**, watch**ed**, wash**ed**"
+          ],
+          [
+            "smile, dance, live",
+            "thêm **-d**",
+            "smile**d**, dance**d**, live**d**"
+          ],
+          [
+            "study, cry, carry",
+            "y → **i** + ed",
+            "stud**ied**, cr**ied**, carr**ied**"
+          ],
+          [
+            "stop, shop, plan",
+            "gấp đôi + ed",
+            "sto**pped**, sho**pped**, pla**nned**"
+          ]
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "She ~~smilied~~ at me.",
+          "right": "She **smiled** at me.",
+          "why": "smile tận cùng là e nên chỉ thêm -d, không có chữ i."
+        },
+        {
+          "wrong": "Yesterday I ~~wash~~ my bike.",
+          "right": "Yesterday I **washed** my bike.",
+          "why": "Có yesterday → việc đã xảy ra → phải thêm -ed."
+        },
+        {
+          "wrong": "They ~~plaied~~ games.",
+          "right": "They **played** games.",
+          "why": "play có nguyên âm a đứng trước y nên giữ y, chỉ thêm -ed."
+        }
+      ],
+      "tip": "Thấy **yesterday, last, ago** là nhớ đổi động từ sang quá khứ. Viết xong, nhìn chữ cuối của động từ để chọn đúng cách thêm -ed.",
+      "check": [
+        {
+          "q": "dance → ?",
+          "a": "danced"
+        },
+        {
+          "q": "cry → ?",
+          "a": "cried"
+        },
+        {
+          "q": "stop → ?",
+          "a": "stopped"
+        }
+      ],
+      "skills": [
+        "past-ed",
+        "past-time"
+      ],
+      "subject": "tieng-anh",
+      "questionIds": []
+    },
+    {
+      "id": "en-past-irregular",
+      "icon": "📋",
+      "title": "Quá khứ đơn: 60 động từ bất quy tắc",
+      "book": "NIK3 Unit 3–4 · Quá khứ đơn · danh sách của cô",
+      "rule": [
+        "Động từ bất quy tắc **không thêm -ed**, mà có **dạng quá khứ riêng**: go → **went**, eat → **ate**.",
+        "**be** có hai dạng: I / he / she / it → **was**; you / we / they → **were**.",
+        "Có động từ giữ nguyên chữ: cut → **cut**, put → **put**, hit → **hit**, read → **read** (đọc là /red/).",
+        "Phải **học thuộc**. Mỗi ngày ôn một nhóm 5 động từ trong bảng."
+      ],
+      "examples": [
+        "Last summer we **went** to the beach.",
+        "I **was** tired, but my friends **were** happy.",
+        "She **ate** noodles for breakfast.",
+        "My dad **bought** a new bike yesterday.",
+        "We **saw** a big castle in the story."
+      ],
+      "table": {
+        "title": "Bảng động từ bất quy tắc (theo thứ tự danh sách của cô)",
+        "head": [
+          "Động từ",
+          "Quá khứ",
+          "Nghĩa"
+        ],
+        "rows": [
+          [
+            "be",
+            "**was / were**",
+            "thì, là, ở"
+          ],
+          [
+            "begin",
+            "**began**",
+            "bắt đầu"
+          ],
+          [
+            "break",
+            "**broke**",
+            "làm vỡ"
+          ],
+          [
+            "bring",
+            "**brought**",
+            "mang đến"
+          ],
+          [
+            "build",
+            "**built**",
+            "xây"
+          ],
+          [
+            "buy",
+            "**bought**",
+            "mua"
+          ],
+          [
+            "catch",
+            "**caught**",
+            "bắt"
+          ],
+          [
+            "choose",
+            "**chose**",
+            "chọn"
+          ],
+          [
+            "come",
+            "**came**",
+            "đến"
+          ],
+          [
+            "cost",
+            "**cost**",
+            "có giá"
+          ],
+          [
+            "cut",
+            "**cut**",
+            "cắt"
+          ],
+          [
+            "do",
+            "**did**",
+            "làm"
+          ],
+          [
+            "draw",
+            "**drew**",
+            "vẽ"
+          ],
+          [
+            "drive",
+            "**drove**",
+            "lái xe"
+          ],
+          [
+            "eat",
+            "**ate**",
+            "ăn"
+          ],
+          [
+            "fall",
+            "**fell**",
+            "ngã, rơi"
+          ],
+          [
+            "feel",
+            "**felt**",
+            "cảm thấy"
+          ],
+          [
+            "find",
+            "**found**",
+            "tìm thấy"
+          ],
+          [
+            "get",
+            "**got**",
+            "lấy, nhận được"
+          ],
+          [
+            "give",
+            "**gave**",
+            "cho, tặng"
+          ],
+          [
+            "go",
+            "**went**",
+            "đi"
+          ],
+          [
+            "grow",
+            "**grew**",
+            "lớn lên, trồng"
+          ],
+          [
+            "have",
+            "**had**",
+            "có"
+          ],
+          [
+            "hear",
+            "**heard**",
+            "nghe thấy"
+          ],
+          [
+            "hit",
+            "**hit**",
+            "đánh, va vào"
+          ],
+          [
+            "hold",
+            "**held**",
+            "cầm, nắm"
+          ],
+          [
+            "keep",
+            "**kept**",
+            "giữ"
+          ],
+          [
+            "know",
+            "**knew**",
+            "biết"
+          ],
+          [
+            "lead",
+            "**led**",
+            "dẫn đường"
+          ],
+          [
+            "leave",
+            "**left**",
+            "rời đi"
+          ],
+          [
+            "let",
+            "**let**",
+            "để cho"
+          ],
+          [
+            "lie",
+            "**lay**",
+            "nằm"
+          ],
+          [
+            "lose",
+            "**lost**",
+            "làm mất, thua"
+          ],
+          [
+            "make",
+            "**made**",
+            "làm ra"
+          ],
+          [
+            "meet",
+            "**met**",
+            "gặp"
+          ],
+          [
+            "pay",
+            "**paid**",
+            "trả tiền"
+          ],
+          [
+            "put",
+            "**put**",
+            "đặt, để"
+          ],
+          [
+            "read",
+            "**read**",
+            "đọc"
+          ],
+          [
+            "ride",
+            "**rode**",
+            "đi (xe đạp), cưỡi"
+          ],
+          [
+            "rise",
+            "**rose**",
+            "mọc lên"
+          ],
+          [
+            "run",
+            "**ran**",
+            "chạy"
+          ],
+          [
+            "say",
+            "**said**",
+            "nói"
+          ],
+          [
+            "see",
+            "**saw**",
+            "nhìn thấy"
+          ],
+          [
+            "sell",
+            "**sold**",
+            "bán"
+          ],
+          [
+            "send",
+            "**sent**",
+            "gửi"
+          ],
+          [
+            "set",
+            "**set**",
+            "đặt, sắp xếp"
+          ],
+          [
+            "sit",
+            "**sat**",
+            "ngồi"
+          ],
+          [
+            "sleep",
+            "**slept**",
+            "ngủ"
+          ],
+          [
+            "speak",
+            "**spoke**",
+            "nói (tiếng)"
+          ],
+          [
+            "spend",
+            "**spent**",
+            "tiêu, dành"
+          ],
+          [
+            "stand",
+            "**stood**",
+            "đứng"
+          ],
+          [
+            "take",
+            "**took**",
+            "cầm đi, mang đi"
+          ],
+          [
+            "teach",
+            "**taught**",
+            "dạy"
+          ],
+          [
+            "tell",
+            "**told**",
+            "kể, bảo"
+          ],
+          [
+            "think",
+            "**thought**",
+            "nghĩ"
+          ],
+          [
+            "throw",
+            "**threw**",
+            "ném"
+          ],
+          [
+            "understand",
+            "**understood**",
+            "hiểu"
+          ],
+          [
+            "wear",
+            "**wore**",
+            "mặc, đội"
+          ],
+          [
+            "win",
+            "**won**",
+            "thắng"
+          ],
+          [
+            "write",
+            "**wrote**",
+            "viết"
+          ]
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "Last weekend we ~~goed~~ to the zoo.",
+          "right": "Last weekend we **went** to the zoo.",
+          "why": "go là động từ bất quy tắc: go → went."
+        },
+        {
+          "wrong": "We ~~was~~ at home.",
+          "right": "We **were** at home.",
+          "why": "we, you, they → were."
+        },
+        {
+          "wrong": "The cat ~~lied~~ in the sun.",
+          "right": "The cat **lay** in the sun.",
+          "why": "lie (nằm) → lay. lied là quá khứ của lie nghĩa là nói dối."
+        }
+      ],
+      "tip": "Học theo cặp đọc thành tiếng: **go – went, eat – ate, see – saw**. Che cột \"Quá khứ\" rồi tự đọc lại.",
+      "check": [
+        {
+          "q": "buy → ?",
+          "a": "bought"
+        },
+        {
+          "q": "They ___ (be) at the park.",
+          "a": "were"
+        },
+        {
+          "q": "write → ?",
+          "a": "wrote"
+        }
+      ],
+      "skills": [
+        "past-irregular"
+      ],
+      "subject": "tieng-anh",
+      "questionIds": []
+    },
+    {
+      "id": "en-past-didnt-did",
+      "icon": "❔",
+      "title": "Quá khứ đơn: câu phủ định (didn't) và câu hỏi (Did…?)",
+      "book": "NIK3 Unit 3–4 · Quá khứ đơn",
+      "rule": [
+        "Câu phủ định: **didn't + động từ nguyên mẫu**. I **didn't go**. (không viết didn't went)",
+        "Câu hỏi: **Did + người + động từ nguyên mẫu?** **Did** you **go** to the park?",
+        "Trả lời: **Yes, I did.** / **No, I didn't.** (không lặp lại động từ)",
+        "Câu hỏi có từ để hỏi: **What / Where / Who / When / Why / How + did + người + động từ nguyên mẫu?**",
+        "Với be thì không dùng did: **Was** it fun? – Yes, it **was**. / **Were** they happy? – No, they **weren't**."
+      ],
+      "examples": [
+        "I **didn't watch** TV last night.",
+        "She **didn't eat** the cake.",
+        "**Did** you **visit** your grandma? – Yes, I **did**.",
+        "**Where did** you **go** last summer? – I went to Da Nang.",
+        "**What did** the giant **eat**? – He ate bread."
+      ],
+      "table": {
+        "title": "Câu khẳng định → phủ định → câu hỏi",
+        "head": [
+          "Khẳng định",
+          "Phủ định",
+          "Câu hỏi"
+        ],
+        "rows": [
+          [
+            "He **went** to school.",
+            "He **didn't go** to school.",
+            "**Did** he **go** to school?"
+          ],
+          [
+            "They **played** games.",
+            "They **didn't play** games.",
+            "**Did** they **play** games?"
+          ],
+          [
+            "She **saw** a dragon.",
+            "She **didn't see** a dragon.",
+            "What **did** she **see**?"
+          ]
+        ]
+      },
+      "mistakes": [
+        {
+          "wrong": "I didn't ~~went~~ to the zoo.",
+          "right": "I didn't **go** to the zoo.",
+          "why": "Sau didn't, động từ trở về nguyên mẫu."
+        },
+        {
+          "wrong": "I ~~didin't~~ like it.",
+          "right": "I **didn't** like it.",
+          "why": "Viết đúng: d-i-d-n-'-t (did + n't)."
+        },
+        {
+          "wrong": "Where ~~you did~~ go?",
+          "right": "Where **did you** go?",
+          "why": "Từ để hỏi → did → người → động từ."
+        },
+        {
+          "wrong": "Did you ~~saw~~ the castle?",
+          "right": "Did you **see** the castle?",
+          "why": "Câu hỏi đã có did nên động từ để nguyên mẫu."
+        }
+      ],
+      "tip": "**did** đã mang nghĩa quá khứ rồi, nên động từ đi sau nó **luôn ở dạng nguyên mẫu**.",
+      "check": [
+        {
+          "q": "She didn't ___ (buy) the book.",
+          "a": "buy"
+        },
+        {
+          "q": "___ you play football yesterday?",
+          "a": "Did"
+        },
+        {
+          "q": "Did they win? – No, they ___.",
+          "a": "didn't"
+        }
+      ],
+      "skills": [
+        "past-negative"
+      ],
+      "subject": "tieng-anh",
       "questionIds": []
     }
   ]

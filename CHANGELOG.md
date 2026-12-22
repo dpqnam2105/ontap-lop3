@@ -1,5 +1,8 @@
 # CHANGELOG — Vương Quốc Thỏ (ontap-lop3)
 
+## 2026-12-22 (trưa) — 💡 Lý thuyết Tiếng Anh: Quá khứ đơn
+- Tab Tiếng Anh có nhóm "Quá khứ đơn" với 3 bài: thêm -ed, bảng 60 động từ bất quy tắc theo danh sách cô (kèm nghĩa), câu phủ định didn't và câu hỏi Did…?. Mỗi bài có nút Luyện 5 câu từ kho câu quá khứ đơn đã có.
+
 ## 2026-12-22 (chiều) — Thêm 14 câu ôn thi Toán
 - Chủ đề "📝 Ôn thi cuối học kì 1" thêm 14 câu: sắp xếp số có ba chữ số, tìm số trong ô trống khi một vế là phép tính, phân biệt "bớt đi" và "giảm đi … lần", bài "cần ít nhất" khi chia vừa hết, dãy số cách đều.
 
