@@ -1,5 +1,8 @@
 # CHANGELOG — Vương Quốc Thỏ (ontap-lop3)
 
+## 2026-12-22 (tối) — Thêm 19 câu ôn thi Toán
+- Chủ đề "📝 Ôn thi cuối học kì 1" thêm 19 câu theo các đề ôn mới của trường: số liền trước/liền sau, dãy số (số thứ mấy, có bao nhiêu số), chọn đơn vị đo, đổi đơn vị, bán kính – đường kính, trung điểm, tìm số khi biết thương và số dư, bài toán "tuần đầu + các tuần sau".
+
 ## 2026-12-22 (trưa) — 💡 Lý thuyết Tiếng Anh: Quá khứ đơn
 - Tab Tiếng Anh có nhóm "Quá khứ đơn" với 3 bài: thêm -ed, bảng 60 động từ bất quy tắc theo danh sách cô (kèm nghĩa), câu phủ định didn't và câu hỏi Did…?. Mỗi bài có nút Luyện 5 câu từ kho câu quá khứ đơn đã có.
 

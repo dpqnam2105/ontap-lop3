@@ -1288,6 +1288,366 @@
         "source": "on-thi-cuoi-hk1-bo-sung-20261222",
         "id": "toan_on-thi-cuoi-hk1_q068",
         "stage": 3
+      },
+      {
+        "q": "Số liền trước của số lẻ lớn nhất có ba chữ số là:",
+        "choices": [
+          "998",
+          "999",
+          "997",
+          "1000"
+        ],
+        "a": 0,
+        "hint": "Tìm số lẻ lớn nhất có ba chữ số trước. Số liền trước thì bớt đi 1.",
+        "explain": "Số lẻ lớn nhất có ba chữ số là 999. Số liền trước của 999 là 998.",
+        "difficulty": 2,
+        "skill": "so-lon-be-nhat",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q069",
+        "stage": 3
+      },
+      {
+        "q": "Số liền sau của số chẵn lớn nhất có ba chữ số khác nhau là:",
+        "choices": [
+          "986",
+          "999",
+          "987",
+          "985"
+        ],
+        "a": 2,
+        "hint": "Tìm số chẵn lớn nhất có ba chữ số khác nhau trước, rồi thêm 1.",
+        "explain": "Số chẵn lớn nhất có ba chữ số khác nhau là 986. Số liền sau là 987.",
+        "difficulty": 2,
+        "skill": "so-lon-be-nhat",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q070",
+        "stage": 3
+      },
+      {
+        "q": "Cho dãy số: 410; 413; 416; 419; … Số thứ 6 của dãy là:",
+        "choices": [
+          "422",
+          "428",
+          "425",
+          "430"
+        ],
+        "a": 2,
+        "hint": "Số hạng thứ n = (n − 1) × khoảng cách + SBN. Tìm khoảng cách trước.",
+        "explain": "Khoảng cách là 3. Số thứ 6 = (6 − 1) × 3 + 410 = 15 + 410 = 425.",
+        "difficulty": 2,
+        "skill": "so-hang-thu-n",
+        "theoryId": "toan-day-so-so-hang-thu-n",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q071",
+        "stage": 3
+      },
+      {
+        "q": "Cho dãy số: 540; 534; 528; 522; … Số thứ 7 của dãy là:",
+        "choices": [
+          "504",
+          "510",
+          "498",
+          "516"
+        ],
+        "a": 0,
+        "hint": "Dãy giảm dần. Từ số thứ nhất đến số thứ 7 phải giảm mấy lần khoảng cách?",
+        "explain": "Mỗi lần giảm 6. Từ số thứ 1 đến số thứ 7 giảm 6 lần: 540 − 6 × 6 = 540 − 36 = 504.",
+        "difficulty": 2,
+        "skill": "so-hang-thu-n",
+        "theoryId": "toan-day-so-so-hang-thu-n",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q072",
+        "stage": 3
+      },
+      {
+        "q": "Dãy số 0; 5; 10; 15; …; 75 có tất cả bao nhiêu số?",
+        "choices": [
+          "15 số",
+          "14 số",
+          "75 số",
+          "16 số"
+        ],
+        "a": 3,
+        "hint": "Số các số hạng = (SLN − SBN) : khoảng cách + 1. Đừng quên cộng 1.",
+        "explain": "(75 − 0) : 5 + 1 = 15 + 1 = 16 số.",
+        "difficulty": 2,
+        "skill": "so-so-hang",
+        "theoryId": "toan-day-so-so-so-hang",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q073",
+        "stage": 3
+      },
+      {
+        "q": "Dãy số 105; 110; 115; …; 180 có tất cả bao nhiêu số?",
+        "choices": [
+          "15 số",
+          "17 số",
+          "16 số",
+          "75 số"
+        ],
+        "a": 2,
+        "hint": "Tìm khoảng cách, rồi dùng: (SLN − SBN) : khoảng cách + 1.",
+        "explain": "(180 − 105) : 5 + 1 = 15 + 1 = 16 số.",
+        "difficulty": 2,
+        "skill": "so-so-hang",
+        "theoryId": "toan-day-so-so-so-hang",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q074",
+        "stage": 3
+      },
+      {
+        "q": "Bề dày của một đồng xu khoảng 2 …",
+        "choices": [
+          "cm",
+          "mm",
+          "dm",
+          "m"
+        ],
+        "a": 1,
+        "hint": "Hãy nghĩ đồng xu mỏng đến mức nào khi so với 1 cm trên thước.",
+        "explain": "Đồng xu rất mỏng, chỉ khoảng 2 mm. 2 cm đã dày bằng ngón tay.",
+        "difficulty": 2,
+        "skill": "don-vi-thich-hop",
+        "theoryId": "toan-do-dai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q075",
+        "stage": 3
+      },
+      {
+        "q": "Quả trứng gà nặng khoảng 50 …",
+        "choices": [
+          "g",
+          "kg",
+          "ml",
+          "l"
+        ],
+        "a": 0,
+        "hint": "Quả trứng đo cân nặng. 50 kg nặng bằng một người lớn.",
+        "explain": "Đo cân nặng dùng g hoặc kg. Quả trứng gà nặng khoảng 50 g. ml và l dùng cho chất lỏng.",
+        "difficulty": 2,
+        "skill": "don-vi-thich-hop",
+        "theoryId": "toan-khoi-luong-dung-tich",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q076",
+        "stage": 3
+      },
+      {
+        "q": "604 mm = ?",
+        "choices": [
+          "6 dm 4 cm",
+          "60 dm 4 mm",
+          "64 cm",
+          "6 dm 4 mm"
+        ],
+        "a": 3,
+        "hint": "1 dm = 100 mm. Tách 604 mm thành 600 mm và 4 mm.",
+        "explain": "600 mm = 6 dm, còn 4 mm. Vậy 604 mm = 6 dm 4 mm. 6 dm 4 cm là 640 mm.",
+        "difficulty": 2,
+        "skill": "convert",
+        "theoryId": "toan-do-dai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q077",
+        "stage": 3
+      },
+      {
+        "q": "3 l 50 ml = … ml",
+        "choices": [
+          "350 ml",
+          "3500 ml",
+          "3050 ml",
+          "3005 ml"
+        ],
+        "a": 2,
+        "hint": "1 l = 1000 ml. Đổi 3 l ra mi-li-lít rồi cộng thêm 50 ml.",
+        "explain": "3 l = 3000 ml. 3000 ml + 50 ml = 3050 ml.",
+        "difficulty": 2,
+        "skill": "convert",
+        "theoryId": "toan-khoi-luong-dung-tich",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q078",
+        "stage": 3
+      },
+      {
+        "q": "Điền dấu: 1/3 giờ … 1/4 giờ",
+        "choices": [
+          "<",
+          ">",
+          "=",
+          "Không so sánh được"
+        ],
+        "a": 1,
+        "hint": "Đổi ra phút: 1 giờ = 60 phút. Một phần ba và một phần tư của 60 phút là bao nhiêu?",
+        "explain": "1/3 giờ = 60 : 3 = 20 phút; 1/4 giờ = 60 : 4 = 15 phút. 20 phút > 15 phút.",
+        "difficulty": 2,
+        "skill": "compare",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q079",
+        "stage": 3
+      },
+      {
+        "q": "Tìm một số, biết số đó giảm đi 7 lần thì được 8 và dư 4. Số đó là:",
+        "choices": [
+          "60",
+          "56",
+          "52",
+          "19"
+        ],
+        "a": 0,
+        "hint": "Giảm đi 7 lần là chia cho 7. Số bị chia = Thương × Số chia + Số dư.",
+        "explain": "8 × 7 + 4 = 56 + 4 = 60. Thử lại: 60 : 7 = 8 (dư 4).",
+        "difficulty": 2,
+        "skill": "tim-so-bi-chia",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q080",
+        "stage": 3
+      },
+      {
+        "q": "Một số chia cho 5 được thương là 24. Số đó chia cho 8 được thương là:",
+        "choices": [
+          "3",
+          "120",
+          "16",
+          "15"
+        ],
+        "a": 3,
+        "hint": "Tìm số đó trước: Thương × Số chia. Rồi chia số đó cho 8.",
+        "explain": "Số đó là 24 × 5 = 120. 120 : 8 = 15.",
+        "difficulty": 2,
+        "skill": "tim-so-bi-chia",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q081",
+        "stage": 3
+      },
+      {
+        "q": "Hình tròn có đường kính 128 cm. Bán kính của hình tròn đó là:",
+        "choices": [
+          "64 mm",
+          "256 cm",
+          "640 mm",
+          "1280 mm"
+        ],
+        "a": 2,
+        "hint": "Bán kính bằng một nửa đường kính. Sau đó đổi xăng-ti-mét ra mi-li-mét: 1 cm = 10 mm.",
+        "explain": "Bán kính = 128 : 2 = 64 cm. 64 cm = 640 mm.",
+        "difficulty": 2,
+        "skill": "hinh-tron",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q082",
+        "stage": 3
+      },
+      {
+        "q": "Hình tròn có bán kính 45 cm. Đường kính của hình tròn đó là:",
+        "choices": [
+          "90 mm",
+          "900 mm",
+          "450 mm",
+          "45 mm"
+        ],
+        "a": 1,
+        "hint": "Đường kính gấp 2 lần bán kính. Rồi đổi ra mi-li-mét: 1 cm = 10 mm.",
+        "explain": "Đường kính = 45 × 2 = 90 cm. 90 cm = 900 mm.",
+        "difficulty": 2,
+        "skill": "hinh-tron",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q083",
+        "stage": 3
+      },
+      {
+        "q": "Trên đoạn thẳng GH có các điểm P, Q, R theo thứ tự từ G đến H. Biết GP = 4 cm, PQ = 1 cm, QR = 3 cm, RH = 2 cm. Trung điểm của đoạn thẳng GH là điểm:",
+        "choices": [
+          "Q",
+          "P",
+          "R",
+          "Không có điểm nào"
+        ],
+        "a": 0,
+        "hint": "Tính độ dài cả đoạn GH, lấy một nửa. Rồi cộng dần từ G xem điểm nào cách G đúng bằng một nửa.",
+        "explain": "GH = 4 + 1 + 3 + 2 = 10 cm, một nửa là 5 cm. GQ = 4 + 1 = 5 cm nên Q là trung điểm.",
+        "difficulty": 2,
+        "skill": "trung-diem",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q084",
+        "stage": 3
+      },
+      {
+        "q": "Đoạn thẳng MN dài 2 dm. O là trung điểm của đoạn thẳng MN. Đoạn OM dài:",
+        "choices": [
+          "1 cm",
+          "20 cm",
+          "5 cm",
+          "10 cm"
+        ],
+        "a": 3,
+        "hint": "Đổi 2 dm ra xăng-ti-mét trước, rồi lấy một nửa.",
+        "explain": "2 dm = 20 cm. OM = 20 : 2 = 10 cm.",
+        "difficulty": 2,
+        "skill": "trung-diem",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q085",
+        "stage": 3
+      },
+      {
+        "q": "Số 50 bớt đi 8 đơn vị, rồi gấp lên 2 lần thì được:",
+        "choices": [
+          "92",
+          "58",
+          "84",
+          "100"
+        ],
+        "a": 2,
+        "hint": "Làm lần lượt theo thứ tự: bớt đi trước, gấp lên sau.",
+        "explain": "50 − 8 = 42. 42 × 2 = 84.",
+        "difficulty": 2,
+        "skill": "chuoi-gap-giam",
+        "theoryId": "toan-gap-giam",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q086",
+        "stage": 3
+      },
+      {
+        "q": "Tuần đầu đội công nhân trồng được 68 cây. Ba tuần tiếp theo, mỗi tuần trồng được 85 cây. Hỏi sau 4 tuần, đội trồng được tất cả bao nhiêu cây?",
+        "choices": [
+          "153 cây",
+          "323 cây",
+          "340 cây",
+          "313 cây"
+        ],
+        "a": 1,
+        "hint": "Tính số cây ba tuần sau trước, rồi cộng với tuần đầu. Cộng xong nhớ thử lại.",
+        "explain": "Ba tuần sau: 85 × 3 = 255 cây. Cả 4 tuần: 255 + 68 = 323 cây.",
+        "difficulty": 2,
+        "skill": "word-2step-gap-giam",
+        "theoryId": "toan-giai-toan-loi-van",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-dot3-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q087",
+        "stage": 3
       }
     ]
   }

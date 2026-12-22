@@ -9,7 +9,7 @@ const lessonIds = new Set(theory.lessons.map(l => l.id));
 const t = idx.topics[0];
 assert.strictEqual(t.file, 'on-thi-cuoi-hk1.json', 'chủ đề ôn thi phải đứng đầu');
 assert.strictEqual(t.count, qs.length);
-assert.strictEqual(qs.length, 68);
+assert.strictEqual(qs.length, 87);
 assert.strictEqual(new Set(qs.map(q => q.id)).size, qs.length, 'trùng id');
 const pos = [0, 0, 0, 0];
 for (const q of qs) {
@@ -28,4 +28,4 @@ assert.ok(Math.max(...pos) - Math.min(...pos) <= 2, 'đáp án lệch vị trí:
 const g = theory.subjects.find(s => s.id === 'toan').groups[0];
 assert.strictEqual(g.name, 'Ôn thi cuối học kì 1');
 g.lessons.forEach(id => assert.ok(lessonIds.has(id), 'thiếu bài ' + id));
-console.log('toan-onthi-hk1 OK — 68 câu, đáp án ' + pos.join('/') + ', 6 bài lý thuyết');
+console.log('toan-onthi-hk1 OK — 87 câu, đáp án ' + pos.join('/') + ', 6 bài lý thuyết');
