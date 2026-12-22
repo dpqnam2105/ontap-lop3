@@ -1285,8 +1285,8 @@
       "book": "SGK Toán 3 · Bài 2, Bài 36, Bài 37",
       "rule": [
         "Viết các chữ số **thẳng cột**: đơn vị thẳng đơn vị, chục thẳng chục.",
-        "**Cộng:** tính từ phải sang trái. Tổng ở một hàng từ 10 trở lên thì viết chữ số đơn vị, **nhớ 1** sang hàng bên trái.",
-        "**Trừ:** tính từ phải sang trái. Hàng trên bé hơn hàng dưới thì mượn 1 chục, rồi **nhớ trả 1** vào hàng bên trái của số trừ.",
+        "**Cộng hai số:** tính từ phải sang trái. Tổng ở một hàng từ 10 trở lên thì viết chữ số đơn vị, **nhớ 1** sang hàng bên trái.",
+        "**Trừ:** tính từ phải sang trái. Ở mỗi hàng, nếu chữ số trên nhỏ hơn số cần trừ thì **thêm 10** vào chữ số trên để trừ, **nhớ 1** sang hàng liền bên trái của số trừ. Ở lượt tiếp theo, **cộng số nhớ** trước khi trừ.",
         "**Nhân với số có một chữ số:** tính từ phải sang trái. Số nhớ có thể là 1, 2, 3…; cộng **đúng số nhớ** vào tích hàng bên trái.",
         "**Chia:** tính từ **trái sang phải**, mỗi lượt: chia – nhân – trừ – hạ.",
         "Thử lại: cộng → **tổng − một số hạng = số hạng kia**; trừ → **hiệu + số trừ = số bị trừ**; chia → **thương × số chia + số dư = số bị chia**, số dư phải **bé hơn số chia** (chia hết thì số dư là 0)."
