@@ -6,6 +6,9 @@ Ghi lại mỗi lần thêm/sửa câu hỏi. Mới nhất ở trên cùng.
 
 ---
 
+## 2026-12-22 (Claude — bổ sung ôn thi cuối HK1 theo đối chiếu của Codex; chờ Codex rà)
+- toan / on-thi-cuoi-hk1 — +14 (q055–q068, GĐ3), source on-thi-cuoi-hk1-bo-sung-20261222: sắp xếp 4 số có ba chữ số ×4, tìm số chưa biết khi một vế là biểu thức ×4, phân biệt "bớt … đơn vị" và "giảm … lần" ×2, "cần ít nhất" khi chia hết ×2, dãy cách đều số có ba chữ số ×2. Ý tưởng dạng bài từ trang ôn của một phụ huynh lớp 3A (Codex đối chiếu); số liệu tự soạn, không lấy câu hay code bên đó. 54 → 68. Đáp án A/B/C/D: 16/18/16/18.
+
 ## 2026-12-22 (Claude — ôn thi cuối học kì 1 Toán; Codex rà 22/12, đã sửa theo góp ý)
 - toan / on-thi-cuoi-hk1 (file mới, chủ đề đầu danh sách) — +54 câu (q001–q054), Giai đoạn 3: số lớn/bé nhất có ba chữ số ×6, thứ tự phép tính ×10, tính thuận tiện ×6, đặt tính có nhớ và thử lại ×6, chia có dư ×5, đơn vị đo ×9, lời văn hai bước/còn lại/gấp mấy lần ×7, hình tròn – trung điểm – khối ×5. Dạng bài lấy theo 4 đề ôn của trường và lỗi thật của Thỏ; số liệu tự đặt. Đáp án A/B/C/D: 13/14/13/14.
 - data/theory — nhóm mới "Ôn thi cuối học kì 1": 6 bài (số lớn/bé nhất có ba chữ số, thứ tự phép tính, tính thuận tiện, đặt tính có nhớ và thử lại, toán có lời văn theo từ khóa, hình tròn – trung điểm – khối).

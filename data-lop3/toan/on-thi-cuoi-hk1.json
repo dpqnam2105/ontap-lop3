@@ -1028,6 +1028,266 @@
         "source": "on-thi-cuoi-hk1-20261222",
         "id": "toan_on-thi-cuoi-hk1_q054",
         "stage": 3
+      },
+      {
+        "q": "Dãy số nào được xếp theo thứ tự từ bé đến lớn?",
+        "choices": [
+          "608; 618; 680; 681",
+          "608; 680; 618; 681",
+          "618; 608; 680; 681",
+          "608; 618; 681; 680"
+        ],
+        "a": 0,
+        "hint": "So sánh hàng trăm trước. Hàng trăm bằng nhau thì so sánh hàng chục, rồi đến hàng đơn vị.",
+        "explain": "Cả bốn số có hàng trăm là 6. So hàng chục: 0 < 1 < 8, nên 608 < 618 < 680 < 681.",
+        "difficulty": 2,
+        "skill": "sap-xep-so",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q055",
+        "stage": 3
+      },
+      {
+        "q": "Dãy số nào được xếp theo thứ tự từ lớn đến bé?",
+        "choices": [
+          "547; 574; 475; 457",
+          "574; 547; 457; 475",
+          "574; 547; 475; 457",
+          "475; 457; 574; 547"
+        ],
+        "a": 2,
+        "hint": "Số nào có hàng trăm lớn hơn thì lớn hơn. Hàng trăm bằng nhau thì xét hàng chục.",
+        "explain": "5 trăm lớn hơn 4 trăm. 574 > 547 vì 7 chục > 4 chục; 475 > 457 vì 7 chục > 5 chục.",
+        "difficulty": 2,
+        "skill": "sap-xep-so",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q056",
+        "stage": 3
+      },
+      {
+        "q": "Dãy số nào được xếp theo thứ tự từ bé đến lớn?",
+        "choices": [
+          "390; 309; 903; 930",
+          "309; 390; 903; 930",
+          "309; 390; 930; 903",
+          "309; 903; 390; 930"
+        ],
+        "a": 1,
+        "hint": "Chú ý chữ số 0: so sánh lần lượt từng hàng từ trái sang phải.",
+        "explain": "309 < 390 vì 0 chục < 9 chục; 903 < 930 vì 0 chục < 3 chục; 3 trăm < 9 trăm.",
+        "difficulty": 2,
+        "skill": "sap-xep-so",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q057",
+        "stage": 3
+      },
+      {
+        "q": "Dãy số nào được xếp theo thứ tự từ lớn đến bé?",
+        "choices": [
+          "772; 762; 767; 726",
+          "767; 772; 762; 726",
+          "772; 767; 726; 762",
+          "772; 767; 762; 726"
+        ],
+        "a": 3,
+        "hint": "Cả bốn số cùng hàng trăm. So sánh hàng chục, hàng chục bằng nhau thì xét hàng đơn vị.",
+        "explain": "Hàng chục: 7 > 6 > 2, nên 772 lớn nhất, 726 bé nhất. 767 > 762 vì 7 > 2 ở hàng đơn vị.",
+        "difficulty": 2,
+        "skill": "sap-xep-so",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q058",
+        "stage": 3
+      },
+      {
+        "q": "Tìm số thích hợp điền vào ô trống: ☐ × 6 = 90 − 42",
+        "choices": [
+          "48",
+          "7",
+          "9",
+          "8"
+        ],
+        "a": 3,
+        "hint": "Tính vế bên phải trước, rồi tìm thừa số chưa biết bằng phép chia.",
+        "explain": "90 − 42 = 48. ☐ × 6 = 48, nên ☐ = 48 : 6 = 8.",
+        "difficulty": 2,
+        "skill": "tim-thanh-phan-bieu-thuc",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q059",
+        "stage": 3
+      },
+      {
+        "q": "Tìm số thích hợp điền vào ô trống: ☐ : 4 = 15 + 12",
+        "choices": [
+          "108",
+          "27",
+          "31",
+          "104"
+        ],
+        "a": 0,
+        "hint": "Tính 15 + 12 trước. Muốn tìm số bị chia, lấy thương nhân với số chia.",
+        "explain": "15 + 12 = 27. ☐ : 4 = 27, nên ☐ = 27 × 4 = 108.",
+        "difficulty": 2,
+        "skill": "tim-thanh-phan-bieu-thuc",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q060",
+        "stage": 3
+      },
+      {
+        "q": "Tìm số thích hợp điền vào ô trống: 72 : ☐ = 3 × 3",
+        "choices": [
+          "9",
+          "63",
+          "8",
+          "6"
+        ],
+        "a": 2,
+        "hint": "Tính 3 × 3 trước. Muốn tìm số chia, lấy số bị chia chia cho thương.",
+        "explain": "3 × 3 = 9. 72 : ☐ = 9, nên ☐ = 72 : 9 = 8.",
+        "difficulty": 2,
+        "skill": "tim-thanh-phan-bieu-thuc",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q061",
+        "stage": 3
+      },
+      {
+        "q": "Tìm số thích hợp điền vào ô trống: ☐ − 125 = 48 × 5",
+        "choices": [
+          "115",
+          "365",
+          "240",
+          "355"
+        ],
+        "a": 1,
+        "hint": "Tính 48 × 5 trước. Muốn tìm số bị trừ, lấy hiệu cộng với số trừ.",
+        "explain": "48 × 5 = 240. ☐ − 125 = 240, nên ☐ = 240 + 125 = 365.",
+        "difficulty": 2,
+        "skill": "tim-thanh-phan-bieu-thuc",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q062",
+        "stage": 3
+      },
+      {
+        "q": "Số 48 giảm đi 6 lần thì được:",
+        "choices": [
+          "8",
+          "42",
+          "54",
+          "288"
+        ],
+        "a": 0,
+        "hint": "\"Giảm đi một số lần\" khác \"bớt đi một số đơn vị\". Giảm đi 6 lần thì làm phép tính gì?",
+        "explain": "Giảm đi 6 lần là chia cho 6: 48 : 6 = 8. Còn bớt đi 6 đơn vị mới là 48 − 6 = 42.",
+        "difficulty": 2,
+        "skill": "times-less",
+        "theoryId": "toan-gap-giam",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q063",
+        "stage": 3
+      },
+      {
+        "q": "Số 48 bớt đi 6 đơn vị thì được:",
+        "choices": [
+          "8",
+          "54",
+          "42",
+          "288"
+        ],
+        "a": 2,
+        "hint": "\"Bớt đi 6 đơn vị\" là lấy đi 6, không phải giảm đi 6 lần.",
+        "explain": "Bớt đi 6 đơn vị là trừ 6: 48 − 6 = 42. Giảm đi 6 lần mới là 48 : 6 = 8.",
+        "difficulty": 2,
+        "skill": "times-less",
+        "theoryId": "toan-gap-giam",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q064",
+        "stage": 3
+      },
+      {
+        "q": "Có 72 quả trứng, mỗi khay đựng được nhiều nhất 8 quả. Cần ít nhất bao nhiêu khay để đựng hết số trứng?",
+        "choices": [
+          "10 khay",
+          "9 khay",
+          "8 khay",
+          "64 khay"
+        ],
+        "a": 1,
+        "hint": "Chia xong, xem phép chia có dư hay không. Chỉ khi còn dư mới cần thêm một khay.",
+        "explain": "72 : 8 = 9, không dư. 9 khay đựng vừa hết, không cần thêm khay nào.",
+        "difficulty": 2,
+        "skill": "chia-du-thuc-te",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q065",
+        "stage": 3
+      },
+      {
+        "q": "Có 150 l nước, mỗi can chứa được nhiều nhất 5 l. Cần ít nhất bao nhiêu can để chứa hết số nước?",
+        "choices": [
+          "31 can",
+          "29 can",
+          "35 can",
+          "30 can"
+        ],
+        "a": 3,
+        "hint": "Chia xong, xem phép chia có dư hay không rồi mới quyết định có thêm can không.",
+        "explain": "150 : 5 = 30, không dư. 30 can chứa vừa hết nước, không cần thêm can.",
+        "difficulty": 2,
+        "skill": "chia-du-thuc-te",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q066",
+        "stage": 3
+      },
+      {
+        "q": "Cho dãy số cách đều: 245; 260; 275; 290; … Số tiếp theo của dãy là:",
+        "choices": [
+          "300",
+          "305",
+          "295",
+          "315"
+        ],
+        "a": 1,
+        "hint": "Tìm khoảng cách giữa hai số liền nhau, rồi cộng vào số cuối.",
+        "explain": "Khoảng cách là 260 − 245 = 15. Số tiếp theo: 290 + 15 = 305.",
+        "difficulty": 2,
+        "skill": "day-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q067",
+        "stage": 3
+      },
+      {
+        "q": "Cho dãy số cách đều: 436; 418; 400; 382; … Số tiếp theo của dãy là:",
+        "choices": [
+          "372",
+          "374",
+          "362",
+          "364"
+        ],
+        "a": 3,
+        "hint": "Dãy giảm dần. Tìm mỗi lần giảm bao nhiêu, rồi trừ tiếp từ số cuối.",
+        "explain": "Mỗi lần giảm 436 − 418 = 18. Số tiếp theo: 382 − 18 = 364.",
+        "difficulty": 2,
+        "skill": "day-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-bo-sung-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q068",
+        "stage": 3
       }
     ]
   }
