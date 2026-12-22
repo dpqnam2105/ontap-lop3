@@ -20,7 +20,7 @@ for (const q of qs) {
   assert.ok(Number.isInteger(q.a) && q.a >= 0 && q.a < 4, m);
   assert.ok(q.hint && q.explain, m + ': thiếu gợi ý/giải thích');
   assert.ok(!q.hint.includes(q.choices[q.a]) || /^\d$/.test(q.choices[q.a]), m + ': gợi ý lộ đáp án');
-  assert.ok(!('stage' in q), m + ': lô ôn thi không gắn giai đoạn để luôn hiện');
+  assert.strictEqual(q.stage, 3, m + ': bộ ôn cuối học kì 1 thuộc Giai đoạn 3');
   if (q.theoryId) assert.ok(lessonIds.has(q.theoryId), m + ': theoryId không có bài');
   pos[q.a]++;
 }

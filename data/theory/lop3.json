@@ -1099,10 +1099,10 @@
       "book": "SGK Toán 3 · Bài 1 · Ôn tập học kì 1",
       "rule": [
         "Số **có ba chữ số**: hàng trăm **không được là 0**.",
-        "Chữ số **khác nhau**: không chữ số nào lặp lại.",
-        "Muốn số **lớn nhất**: chọn chữ số lớn nhất cho hàng trăm, rồi hàng chục, rồi hàng đơn vị.",
-        "Muốn số **bé nhất**: hàng trăm là 1, hàng chục là 0, rồi chữ số bé nhất chưa dùng.",
-        "Số **chẵn** tận cùng 0, 2, 4, 6, 8. Số **lẻ** tận cùng 1, 3, 5, 7, 9. Số **tròn chục** tận cùng là 0."
+        "Chữ số **khác nhau**: không chữ số nào lặp lại. Đề **không** nói khác nhau thì được lặp.",
+        "Muốn số **lớn nhất**: chọn chữ số lớn nhất có thể cho hàng trăm, rồi hàng chục, rồi hàng đơn vị.",
+        "Số bé nhất có ba chữ số là **100**. Nếu đề yêu cầu **khác nhau** thì là **102**.",
+        "Đề có thêm **chẵn / lẻ** thì xét tiếp hàng đơn vị: chẵn tận cùng 0, 2, 4, 6, 8; lẻ tận cùng 1, 3, 5, 7, 9. Số **tròn chục** tận cùng là 0."
       ],
       "table": {
         "title": "Nhớ các số hay gặp",
@@ -1231,12 +1231,16 @@
         "7 × 9 + 7 × 4 − 7 × 3 = 7 × (9 + 4 − 3) = 7 × 10 = 70"
       ],
       "table": {
-        "title": "Dãy cộng trừ cùng một số",
+        "title": "So sánh cách làm",
         "head": [
           "Đề",
           "Cách làm"
         ],
         "rows": [
+          [
+            "8 × 6 + 8 × 3 + 8",
+            "Tính từng tích 48 + 24 + 8 vẫn ra 80 nhưng dài, dễ cộng sai. Cách thuận tiện: 8 × (6 + 3 + 1) = **80**"
+          ],
           [
             "2003 − 3 + 3 + 3 + … + 3 (10 số 3)",
             "2003 − 3 = 2000, còn **9** số 3 cộng thêm: 2000 + 27 = **2027**"
@@ -1245,9 +1249,9 @@
       },
       "mistakes": [
         {
-          "wrong": "8 × 6 + 8 × 3 + 8 = 48 + 24 + 8",
-          "right": "8 × (6 + 3 + 1) = 80",
-          "why": "Tính từng tích vẫn ra đúng nhưng không phải cách thuận tiện, dễ cộng sai."
+          "wrong": "8 × 6 + 8 × 3 + 8 = 8 × ~~(6 + 3)~~",
+          "right": "8 × 6 + 8 × 3 + 8 = 8 × (6 + 3 **+ 1**) = **80**",
+          "why": "Số 8 đứng một mình chính là 8 × 1, phải cộng thêm 1 trong ngoặc."
         },
         {
           "wrong": "274 + 126 = ~~340~~",
@@ -1281,10 +1285,11 @@
       "book": "SGK Toán 3 · Bài 2, Bài 36, Bài 37",
       "rule": [
         "Viết các chữ số **thẳng cột**: đơn vị thẳng đơn vị, chục thẳng chục.",
-        "Tính **từ phải sang trái**. Được 10 trở lên thì **nhớ 1** sang hàng bên trái.",
-        "Thử lại phép cộng: **tổng − một số hạng = số hạng kia**.",
-        "Thử lại phép trừ: **hiệu + số trừ = số bị trừ**.",
-        "Thử lại phép chia: **thương × số chia + số dư = số bị chia**."
+        "**Cộng:** tính từ phải sang trái. Tổng ở một hàng từ 10 trở lên thì viết chữ số đơn vị, **nhớ 1** sang hàng bên trái.",
+        "**Trừ:** tính từ phải sang trái. Hàng trên bé hơn hàng dưới thì mượn 1 chục, rồi **nhớ trả 1** vào hàng bên trái của số trừ.",
+        "**Nhân với số có một chữ số:** tính từ phải sang trái. Số nhớ có thể là 1, 2, 3…; cộng **đúng số nhớ** vào tích hàng bên trái.",
+        "**Chia:** tính từ **trái sang phải**, mỗi lượt: chia – nhân – trừ – hạ.",
+        "Thử lại: cộng → **tổng − một số hạng = số hạng kia**; trừ → **hiệu + số trừ = số bị trừ**; chia → **thương × số chia + số dư = số bị chia**, số dư phải **bé hơn số chia** (chia hết thì số dư là 0)."
       ],
       "examples": [
         "458 + 367 = 825. Thử lại: 825 − 367 = 458 ✓",
@@ -1319,7 +1324,9 @@
         }
       ],
       "subject": "toan",
-      "skills": [],
+      "skills": [
+        "chia-dat-tinh"
+      ],
       "questionIds": []
     },
     {
@@ -1330,7 +1337,8 @@
       "rule": [
         "Đọc đề hai lần, **gạch chân câu hỏi**.",
         "Đề có **hai câu hỏi** thì bài giải phải có **đủ hai câu trả lời**.",
-        "Đề hỏi **còn lại** thì tìm phần đã lấy đi rồi lấy **tổng trừ đi**."
+        "Đề hỏi **còn lại** thì tìm phần đã lấy đi rồi lấy **tổng trừ đi**.",
+        "**Xác định đề cho số nào, hỏi số nào**; không chọn phép tính chỉ theo từ khóa."
       ],
       "table": {
         "title": "Từ khóa và phép tính",
@@ -1348,8 +1356,8 @@
             "chia (: 3)"
           ],
           [
-            "**nhiều hơn, ít hơn** 3",
-            "cộng, trừ (+ 3, − 3)"
+            "biết số A, số B **nhiều hơn / ít hơn** A 3 đơn vị, hỏi số B",
+            "B = A **+** 3 / B = A **−** 3"
           ],
           [
             "số lớn **gấp mấy lần** số bé",
@@ -1376,9 +1384,9 @@
           "why": "28 là số học sinh kể chuyện. Đề hỏi số còn lại nên phải lấy 84 − 28."
         },
         {
-          "wrong": "Bài giải dừng ở 9 × 124 = 1116 và 4 × 124 = 496",
-          "right": "Viết thêm 1116 − 496 = **620** và đáp số",
-          "why": "Bài chưa trả lời câu hỏi thì chưa xong."
+          "wrong": "Có 9 hộp nhãn vở, mỗi hộp 124 chiếc, đã bán 4 hộp. Hỏi còn lại bao nhiêu? Bài giải dừng ở 9 × 124 = 1116 và 4 × 124 = 496",
+          "right": "Viết thêm 1116 − 496 = **620** (chiếc) và đáp số. Cách nhanh hơn: còn 9 − 4 = 5 hộp, 5 × 124 = **620** chiếc",
+          "why": "Đề hỏi số nhãn vở còn lại. Bài chưa trả lời câu hỏi thì chưa xong."
         }
       ],
       "tip": "Làm xong, **đọc lại câu hỏi** rồi xem đáp số đã trả lời đúng câu hỏi đó chưa.",

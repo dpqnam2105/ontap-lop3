@@ -1,7 +1,7 @@
 # CHANGELOG — Vương Quốc Thỏ (ontap-lop3)
 
 ## 2026-12-22 — 📝 Ôn thi cuối học kì 1 môn Toán
-- Môn Toán có chủ đề mới "📝 Ôn thi cuối học kì 1" ở đầu danh sách: 54 câu theo các dạng hay ra trong đề của trường (số lớn nhất/bé nhất, thứ tự phép tính, tính thuận tiện, đặt tính có nhớ, chia có dư, đổi đơn vị, toán có lời văn, hình tròn và trung điểm). Câu nào cũng có gợi ý và lời giải.
+- Môn Toán có chủ đề mới "📝 Ôn thi cuối học kì 1" ở đầu danh sách (hiện khi bố mẹ chọn Giai đoạn 3): 54 câu theo các dạng hay ra trong đề của trường (số lớn nhất/bé nhất, thứ tự phép tính, tính thuận tiện, đặt tính có nhớ, chia có dư, đổi đơn vị, toán có lời văn, hình tròn và trung điểm). Câu nào cũng có gợi ý và lời giải.
 - Lý thuyết Toán có nhóm "Ôn thi cuối học kì 1" với 6 bài ngắn; làm sai câu ôn thi có nút "📒 Xem lại bài".
 
 ## 2026-11-21 — Ôn thi cấp trường Toán

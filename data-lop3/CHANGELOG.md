@@ -6,9 +6,10 @@ Ghi lại mỗi lần thêm/sửa câu hỏi. Mới nhất ở trên cùng.
 
 ---
 
-## 2026-12-22 (Claude — ôn thi cuối học kì 1 Toán; chờ Codex rà)
-- toan / on-thi-cuoi-hk1 (file mới, chủ đề đầu danh sách) — +54 câu (q001–q054), không gắn giai đoạn: số lớn/bé nhất có ba chữ số ×6, thứ tự phép tính ×10, tính thuận tiện ×6, đặt tính có nhớ và thử lại ×6, chia có dư ×5, đơn vị đo ×9, lời văn hai bước/còn lại/gấp mấy lần ×7, hình tròn – trung điểm – khối ×5. Dạng bài lấy theo 4 đề ôn của trường và lỗi thật của Thỏ; số liệu tự đặt. Đáp án A/B/C/D: 13/14/13/14.
+## 2026-12-22 (Claude — ôn thi cuối học kì 1 Toán; Codex rà 22/12, đã sửa theo góp ý)
+- toan / on-thi-cuoi-hk1 (file mới, chủ đề đầu danh sách) — +54 câu (q001–q054), Giai đoạn 3: số lớn/bé nhất có ba chữ số ×6, thứ tự phép tính ×10, tính thuận tiện ×6, đặt tính có nhớ và thử lại ×6, chia có dư ×5, đơn vị đo ×9, lời văn hai bước/còn lại/gấp mấy lần ×7, hình tròn – trung điểm – khối ×5. Dạng bài lấy theo 4 đề ôn của trường và lỗi thật của Thỏ; số liệu tự đặt. Đáp án A/B/C/D: 13/14/13/14.
 - data/theory — nhóm mới "Ôn thi cuối học kì 1": 6 bài (số lớn/bé nhất có ba chữ số, thứ tự phép tính, tính thuận tiện, đặt tính có nhớ và thử lại, toán có lời văn theo từ khóa, hình tròn – trung điểm – khối).
+- Sửa theo Codex: q006 thêm "phép chia hết"; q005 giải thích 900 cũng tròn chục; q043 bỏ "Lớp có"; q032 đổi skill chia-dat-tinh, nối bài đặt tính; q037 ghi nguồn phạm vi (đề ôn của trường); cả lô gắn stage 3. Lý thuyết: tách quy tắc đặt tính theo cộng/trừ/nhân/chia; bài tính thuận tiện đổi lỗi mẫu; bài số có ba chữ số tách trường hợp có/không "khác nhau"; bài lời văn thêm điều kiện cho nhiều hơn/ít hơn và câu nhắc không chọn phép tính theo từ khóa.
 
 
 ## 2026-12-01 (Claude — chia có dư, tham khảo dạng bài Eduten/Bebras; chờ Codex rà)
