@@ -1328,7 +1328,7 @@
         "stage": 3
       },
       {
-        "q": "Cho dãy số: 410; 413; 416; 419; … Số thứ 6 của dãy là:",
+        "q": "Cho dãy số cách đều: 410; 413; 416; 419; … Số thứ 6 của dãy là:",
         "choices": [
           "422",
           "428",
@@ -1347,7 +1347,7 @@
         "stage": 3
       },
       {
-        "q": "Cho dãy số: 540; 534; 528; 522; … Số thứ 7 của dãy là:",
+        "q": "Cho dãy số cách đều: 540; 534; 528; 522; … Số thứ 7 của dãy là:",
         "choices": [
           "504",
           "510",
@@ -1355,7 +1355,7 @@
           "516"
         ],
         "a": 0,
-        "hint": "Dãy giảm dần. Từ số thứ nhất đến số thứ 7 phải giảm mấy lần khoảng cách?",
+        "hint": "Dãy giảm: số hạng thứ n = số đầu tiên − (n − 1) × khoảng cách.",
         "explain": "Mỗi lần giảm 6. Từ số thứ 1 đến số thứ 7 giảm 6 lần: 540 − 6 × 6 = 540 − 36 = 504.",
         "difficulty": 2,
         "skill": "so-hang-thu-n",
@@ -1366,7 +1366,7 @@
         "stage": 3
       },
       {
-        "q": "Dãy số 0; 5; 10; 15; …; 75 có tất cả bao nhiêu số?",
+        "q": "Dãy số cách đều 0; 5; 10; 15; …; 75 có tất cả bao nhiêu số?",
         "choices": [
           "15 số",
           "14 số",
@@ -1385,7 +1385,7 @@
         "stage": 3
       },
       {
-        "q": "Dãy số 105; 110; 115; …; 180 có tất cả bao nhiêu số?",
+        "q": "Dãy số cách đều 105; 110; 115; …; 180 có tất cả bao nhiêu số?",
         "choices": [
           "15 số",
           "17 số",
@@ -1495,10 +1495,11 @@
         "unit": "toan_on-thi-cuoi-hk1",
         "source": "on-thi-cuoi-hk1-dot3-20261222",
         "id": "toan_on-thi-cuoi-hk1_q079",
-        "stage": 3
+        "stage": 3,
+        "scopeNote": "Dạng so sánh phân số của giờ (1/3 giờ, 1/2 giờ) lấy theo đề ôn cuối kì của trường (Phiếu ôn tập Số 8, câu 2B); chưa đối chiếu vị trí trong SGK tập 1."
       },
       {
-        "q": "Tìm một số, biết số đó giảm đi 7 lần thì được 8 và dư 4. Số đó là:",
+        "q": "Tìm một số, biết chia số đó cho 7 được thương là 8 và số dư là 4. Số đó là:",
         "choices": [
           "60",
           "56",
@@ -1506,7 +1507,7 @@
           "19"
         ],
         "a": 0,
-        "hint": "Giảm đi 7 lần là chia cho 7. Số bị chia = Thương × Số chia + Số dư.",
+        "hint": "Số bị chia = Thương × Số chia + Số dư.",
         "explain": "8 × 7 + 4 = 56 + 4 = 60. Thử lại: 60 : 7 = 8 (dư 4).",
         "difficulty": 2,
         "skill": "tim-so-bi-chia",
@@ -1517,7 +1518,7 @@
         "stage": 3
       },
       {
-        "q": "Một số chia cho 5 được thương là 24. Số đó chia cho 8 được thương là:",
+        "q": "Một số chia hết cho 5 được thương là 24. Số đó chia cho 8 được thương là:",
         "choices": [
           "3",
           "120",
