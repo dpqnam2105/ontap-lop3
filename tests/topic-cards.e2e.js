@@ -44,7 +44,7 @@ const root=path.resolve(__dirname,'..');
   assert.equal(await page.evaluate(()=>__starts),0);
   const focused=await second.evaluate(n=>getComputedStyle(n).outlineStyle);assert.notEqual(focused,'none');
   await page.locator('#topicList').screenshot({path:path.join(out,'after-with-review-'+width+'.png')});
-  if(width===1280){const heights=await page.locator('#topicList .topic-card').evaluateAll(ns=>ns.slice(0,2).map(n=>n.getBoundingClientRect().height));assert.ok(heights[1]>heights[0],'neighbor card is not stretched to open height');}
+  if(width===1280){const heights=await page.locator('#topicList .topic-card').evaluateAll(ns=>{const open=ns.find(n=>n.dataset.topicId==='toan_bang-nhan-chia'),r=open.getBoundingClientRect(),nb=ns.find(n=>n!==open&&Math.abs(n.getBoundingClientRect().top-r.top)<2);return [nb.getBoundingClientRect().height,r.height];});assert.ok(heights[1]>heights[0],'neighbor card is not stretched to open height');}
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.ok(await page.locator('#topicList .topic-card').evaluateAll(ns=>ns.every(n=>n.getBoundingClientRect().right<=innerWidth+1)), 'cards fit viewport, not merely hidden overflow');
   // Same source as the actual review session, including wrongs from an excluded lesson.
   await page.evaluate(()=>{const s=App.allData.subjects.find(x=>x.id==='tieng-anh');App.setBookScope(s,{lesson:{'mshoa-explorer2':{unit:6,lesson:1}}});Storage.saveTopicProgress('en_mshoa-e2-u6',[],[12,15]);});

@@ -45,7 +45,7 @@ const root=path.resolve(__dirname,'..');
   // 2 tab: Toán (mặc định) | Tiếng Anh
   assert.deepEqual(await page.locator('.th-tab').allTextContents(),['🔢 Toán','🌍 Tiếng Anh']);
   assert.equal(await page.locator('.th-tab.active').getAttribute('aria-selected'),'true');
-  assert.equal(await page.locator('.th-card').count(),9);
+  assert.equal(await page.locator('.th-card').count(),15);
   await page.locator('.th-card[data-id="toan-chia-co-du"]').click();
   assert.equal(await page.locator('.dv').count(),3);
   assert.deepEqual(await page.locator('.dv-res').allTextContents(),['19 : 2 = 9 (dư 1)','38 : 5 = 7 (dư 3)','87 : 4 = 21 (dư 3)']);
@@ -146,7 +146,7 @@ const root=path.resolve(__dirname,'..');
   assert.equal(await page.evaluate(()=>'lop3' in Theory._cache),false);
   down=false; await page.locator('[data-th="retry"]').click();
   await page.locator('.th-card').first().waitFor();
-  assert.equal(await page.locator('.th-card').count(),9);
+  assert.equal(await page.locator('.th-card').count(),15);
   await page.unroute('**/data/theory/lop3.json*');
  }
  // Lớp chưa có lý thuyết: lời nhắn thân thiện, không màn trắng

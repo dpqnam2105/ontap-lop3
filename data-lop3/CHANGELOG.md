@@ -6,6 +6,10 @@ Ghi lại mỗi lần thêm/sửa câu hỏi. Mới nhất ở trên cùng.
 
 ---
 
+## 2026-12-22 (Claude — ôn thi cuối học kì 1 Toán; chờ Codex rà)
+- toan / on-thi-cuoi-hk1 (file mới, chủ đề đầu danh sách) — +54 câu (q001–q054), không gắn giai đoạn: số lớn/bé nhất có ba chữ số ×6, thứ tự phép tính ×10, tính thuận tiện ×6, đặt tính có nhớ và thử lại ×6, chia có dư ×5, đơn vị đo ×9, lời văn hai bước/còn lại/gấp mấy lần ×7, hình tròn – trung điểm – khối ×5. Dạng bài lấy theo 4 đề ôn của trường và lỗi thật của Thỏ; số liệu tự đặt. Đáp án A/B/C/D: 13/14/13/14.
+- data/theory — nhóm mới "Ôn thi cuối học kì 1": 6 bài (số lớn/bé nhất có ba chữ số, thứ tự phép tính, tính thuận tiện, đặt tính có nhớ và thử lại, toán có lời văn theo từ khóa, hình tròn – trung điểm – khối).
+
 
 ## 2026-12-01 (Claude — chia có dư, tham khảo dạng bài Eduten/Bebras; chờ Codex rà)
 - toan / nhan-chia-ngoai-bang — +10 (q047–q056, GĐ2): số dư lớn nhất, thương và số dư, tìm số bị chia khi có dư, bài chia đều có thừa. 46 → 56. Đáp án A/B/C/D: 16/13/14/13.

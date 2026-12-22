@@ -4,6 +4,13 @@
   "name": "Toán",
   "topics": [
     {
+      "id": "toan_on-thi-cuoi-hk1",
+      "icon": "📝",
+      "name": "Ôn thi cuối học kì 1",
+      "file": "on-thi-cuoi-hk1.json",
+      "count": 54
+    },
+    {
       "id": "toan_so-den-100000",
       "name": "Số đến 100 000",
       "file": "so-den-100000.json",

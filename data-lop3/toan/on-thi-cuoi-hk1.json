@@ -1,0 +1,979 @@
+{
+  "topic": {
+    "id": "toan_on-thi-cuoi-hk1",
+    "icon": "📝",
+    "name": "Ôn thi cuối học kì 1",
+    "questions": [
+      {
+        "q": "Số lẻ lớn nhất có ba chữ số khác nhau là:",
+        "choices": [
+          "989",
+          "999",
+          "975",
+          "987"
+        ],
+        "a": 3,
+        "hint": "Hàng trăm chọn chữ số lớn nhất, rồi đến hàng chục. Hàng đơn vị phải là chữ số lẻ và chưa dùng.",
+        "explain": "Hàng trăm 9, hàng chục 8, hàng đơn vị là chữ số lẻ lớn nhất chưa dùng là 7 → 987. Số 989 và 999 có chữ số lặp lại.",
+        "difficulty": 2,
+        "skill": "so-lon-be-nhat",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q001"
+      },
+      {
+        "q": "Số chẵn lớn nhất có ba chữ số khác nhau là:",
+        "choices": [
+          "998",
+          "987",
+          "986",
+          "978"
+        ],
+        "a": 2,
+        "hint": "Chọn hàng trăm, hàng chục lớn nhất có thể. Hàng đơn vị là chữ số chẵn chưa dùng.",
+        "explain": "Hàng trăm 9, hàng chục 8, hàng đơn vị chẵn lớn nhất chưa dùng là 6 → 986. 998 lặp chữ số 9, 987 là số lẻ.",
+        "difficulty": 2,
+        "skill": "so-lon-be-nhat",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q002"
+      },
+      {
+        "q": "Số bé nhất có ba chữ số khác nhau là:",
+        "choices": [
+          "100",
+          "102",
+          "101",
+          "123"
+        ],
+        "a": 1,
+        "hint": "Hàng trăm không được là 0. Các hàng sau chọn chữ số bé nhất chưa dùng.",
+        "explain": "Hàng trăm bé nhất là 1, hàng chục 0, hàng đơn vị bé nhất chưa dùng là 2 → 102. 100 và 101 có chữ số lặp lại.",
+        "difficulty": 2,
+        "skill": "so-lon-be-nhat",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q003"
+      },
+      {
+        "q": "Số lẻ bé nhất có ba chữ số khác nhau là:",
+        "choices": [
+          "101",
+          "103",
+          "105",
+          "113"
+        ],
+        "a": 1,
+        "hint": "Hàng trăm là 1, hàng chục là 0. Hàng đơn vị là chữ số lẻ bé nhất chưa dùng.",
+        "explain": "Chữ số 1 đã dùng ở hàng trăm nên hàng đơn vị lẻ bé nhất là 3 → 103.",
+        "difficulty": 2,
+        "skill": "so-lon-be-nhat",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q004"
+      },
+      {
+        "q": "Số tròn chục lớn nhất có ba chữ số là:",
+        "choices": [
+          "990",
+          "999",
+          "900",
+          "980"
+        ],
+        "a": 0,
+        "hint": "Số tròn chục có chữ số hàng đơn vị là 0.",
+        "explain": "Số tròn chục tận cùng là 0. Lớn nhất có ba chữ số là 990. 999 không tròn chục, 900 là số tròn trăm.",
+        "difficulty": 1,
+        "skill": "so-lon-be-nhat",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q005"
+      },
+      {
+        "q": "Số chia là số lớn nhất có một chữ số. Thương là số chẵn bé nhất có ba chữ số khác nhau. Số bị chia là:",
+        "choices": [
+          "111",
+          "908",
+          "928",
+          "918"
+        ],
+        "a": 3,
+        "hint": "Tìm số chia và thương trước. Số bị chia = Thương × Số chia.",
+        "explain": "Số chia là 9. Thương là 102. Số bị chia = 102 × 9 = 918.",
+        "difficulty": 3,
+        "skill": "so-lon-be-nhat",
+        "theoryId": "toan-so-ba-chu-so",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q006"
+      },
+      {
+        "q": "600 − 120 : 4 = ?",
+        "choices": [
+          "120",
+          "480",
+          "570",
+          "580"
+        ],
+        "a": 2,
+        "hint": "Biểu thức có trừ và chia: làm phép chia trước.",
+        "explain": "120 : 4 = 30, rồi 600 − 30 = 570. Nếu trừ trước sẽ ra (600 − 120) : 4 = 120 là sai.",
+        "difficulty": 2,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q007"
+      },
+      {
+        "q": "125 + 75 × 2 = ?",
+        "choices": [
+          "400",
+          "350",
+          "275",
+          "265"
+        ],
+        "a": 2,
+        "hint": "Nhân, chia trước; cộng, trừ sau.",
+        "explain": "75 × 2 = 150, rồi 125 + 150 = 275. Cộng trước sẽ ra 200 × 2 = 400 là sai.",
+        "difficulty": 2,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q008"
+      },
+      {
+        "q": "850 m − 115 m × 6 = ?",
+        "choices": [
+          "4410 m",
+          "160 m",
+          "690 m",
+          "260 m"
+        ],
+        "a": 1,
+        "hint": "Gạch chân phép nhân, tính phép nhân trước.",
+        "explain": "115 m × 6 = 690 m, rồi 850 m − 690 m = 160 m.",
+        "difficulty": 3,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q009"
+      },
+      {
+        "q": "81 : 9 × 3 = ?",
+        "choices": [
+          "27",
+          "3",
+          "9",
+          "24"
+        ],
+        "a": 0,
+        "hint": "Chỉ có nhân và chia thì tính lần lượt từ trái sang phải.",
+        "explain": "81 : 9 = 9, rồi 9 × 3 = 27. Không được tính 9 × 3 trước.",
+        "difficulty": 2,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q010"
+      },
+      {
+        "q": "96 : 4 : 2 = ?",
+        "choices": [
+          "48",
+          "24",
+          "6",
+          "12"
+        ],
+        "a": 3,
+        "hint": "Hai phép chia liền nhau: tính từ trái sang phải.",
+        "explain": "96 : 4 = 24, rồi 24 : 2 = 12.",
+        "difficulty": 2,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q011"
+      },
+      {
+        "q": "105 × 6 : 3 = ?",
+        "choices": [
+          "630",
+          "105",
+          "200",
+          "210"
+        ],
+        "a": 3,
+        "hint": "Chỉ có nhân và chia: tính lần lượt từ trái sang phải.",
+        "explain": "105 × 6 = 630, rồi 630 : 3 = 210.",
+        "difficulty": 3,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q012"
+      },
+      {
+        "q": "(215 − 5) × 4 = ?",
+        "choices": [
+          "195",
+          "830",
+          "840",
+          "860"
+        ],
+        "a": 2,
+        "hint": "Có dấu ngoặc thì tính trong ngoặc trước.",
+        "explain": "215 − 5 = 210, rồi 210 × 4 = 840. Nếu nhân 5 × 4 trước sẽ ra 195 là sai.",
+        "difficulty": 2,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q013"
+      },
+      {
+        "q": "115 × (527 − 523) = ?",
+        "choices": [
+          "450",
+          "460",
+          "119",
+          "470"
+        ],
+        "a": 1,
+        "hint": "Tính trong ngoặc trước, rồi đặt tính nhân.",
+        "explain": "527 − 523 = 4, rồi 115 × 4 = 460.",
+        "difficulty": 2,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q014"
+      },
+      {
+        "q": "Biểu thức nào có giá trị bằng 80?",
+        "choices": [
+          "60 + 40 : 2",
+          "(60 + 40) : 2",
+          "60 − 40 : 2",
+          "60 : 2 + 40"
+        ],
+        "a": 0,
+        "hint": "Tính giá trị từng biểu thức, nhớ làm phép chia trước nếu không có ngoặc.",
+        "explain": "60 + 40 : 2 = 60 + 20 = 80. Các biểu thức còn lại bằng 50, 40, 70.",
+        "difficulty": 3,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q015"
+      },
+      {
+        "q": "Bin tính: 72 : 8 + 9 × 6 = 9 + 9 × 6 = 18 × 6 = 108. Kết quả đúng là:",
+        "choices": [
+          "63",
+          "108",
+          "117",
+          "54"
+        ],
+        "a": 0,
+        "hint": "Bin đã cộng trước khi nhân. Con tính lại: nhân, chia trước; cộng sau.",
+        "explain": "72 : 8 = 9 và 9 × 6 = 54, rồi 9 + 54 = 63.",
+        "difficulty": 3,
+        "skill": "thu-tu-phep-tinh",
+        "theoryId": "toan-thu-tu-phep-tinh",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q016"
+      },
+      {
+        "q": "Tính 146 + 238 + 354 + 162. Cách nhóm nào thuận tiện nhất?",
+        "choices": [
+          "(146 + 238) + (354 + 162)",
+          "(146 + 162) + (238 + 354)",
+          "146 + (238 + 354 + 162)",
+          "(146 + 354) + (238 + 162)"
+        ],
+        "a": 3,
+        "hint": "Tìm các cặp số có tổng tròn trăm: nhìn chữ số hàng đơn vị cộng lại bằng 10.",
+        "explain": "146 + 354 = 500 và 238 + 162 = 400, nên tổng là 900.",
+        "difficulty": 2,
+        "skill": "tinh-thuan-tien",
+        "theoryId": "toan-tinh-thuan-tien",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q017"
+      },
+      {
+        "q": "Cặp số nào có tổng là số tròn trăm?",
+        "choices": [
+          "274 và 136",
+          "265 và 145",
+          "274 và 126",
+          "238 và 152"
+        ],
+        "a": 2,
+        "hint": "Cộng nhẩm từng cặp, nhớ số nhớ ở hàng chục.",
+        "explain": "274 + 126 = 400. Các cặp còn lại bằng 410, 410, 390.",
+        "difficulty": 2,
+        "skill": "tinh-thuan-tien",
+        "theoryId": "toan-tinh-thuan-tien",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q018"
+      },
+      {
+        "q": "9 × 7 + 9 × 2 + 9 = ?",
+        "choices": [
+          "89",
+          "90",
+          "81",
+          "99"
+        ],
+        "a": 1,
+        "hint": "Có thừa số 9 chung. Số 9 cuối cùng chính là 9 × 1.",
+        "explain": "9 × 7 + 9 × 2 + 9 × 1 = 9 × (7 + 2 + 1) = 9 × 10 = 90.",
+        "difficulty": 2,
+        "skill": "tinh-thuan-tien",
+        "theoryId": "toan-tinh-thuan-tien",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q019"
+      },
+      {
+        "q": "135 × 3 + 135 × 6 + 135 = 135 × ?",
+        "choices": [
+          "9",
+          "10",
+          "8",
+          "11"
+        ],
+        "a": 1,
+        "hint": "Viết số 135 cuối thành 135 × 1 rồi cộng các thừa số còn lại.",
+        "explain": "135 × 3 + 135 × 6 + 135 × 1 = 135 × (3 + 6 + 1) = 135 × 10.",
+        "difficulty": 2,
+        "skill": "tinh-thuan-tien",
+        "theoryId": "toan-tinh-thuan-tien",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q020"
+      },
+      {
+        "q": "7 × 9 + 7 × 4 − 7 × 3 = ?",
+        "choices": [
+          "70",
+          "84",
+          "63",
+          "91"
+        ],
+        "a": 0,
+        "hint": "Có thừa số 7 chung: cộng, trừ các thừa số còn lại trước.",
+        "explain": "7 × (9 + 4 − 3) = 7 × 10 = 70.",
+        "difficulty": 2,
+        "skill": "tinh-thuan-tien",
+        "theoryId": "toan-tinh-thuan-tien",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q021"
+      },
+      {
+        "q": "1005 − 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 = ?",
+        "choices": [
+          "1040",
+          "1005",
+          "1000",
+          "1035"
+        ],
+        "a": 3,
+        "hint": "Đếm xem có tất cả bao nhiêu số 5. Lấy 1005 − 5 trước, còn lại bao nhiêu số 5 cộng thêm?",
+        "explain": "Có 8 số 5. 1005 − 5 = 1000, còn 7 số 5 cộng thêm là 35 → 1035.",
+        "difficulty": 3,
+        "skill": "tinh-thuan-tien",
+        "theoryId": "toan-tinh-thuan-tien",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q022"
+      },
+      {
+        "q": "458 + 367 = ?",
+        "choices": [
+          "815",
+          "725",
+          "825",
+          "835"
+        ],
+        "a": 2,
+        "hint": "Cộng từ hàng đơn vị. Hàng nào được 10 trở lên thì nhớ 1 sang hàng bên trái.",
+        "explain": "8 + 7 = 15, viết 5 nhớ 1. 5 + 6 + 1 = 12, viết 2 nhớ 1. 4 + 3 + 1 = 8 → 825.",
+        "difficulty": 2,
+        "skill": "dat-tinh-co-nho",
+        "theoryId": "toan-dat-tinh-thu-lai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q023"
+      },
+      {
+        "q": "634 − 218 = ?",
+        "choices": [
+          "424",
+          "426",
+          "416",
+          "406"
+        ],
+        "a": 2,
+        "hint": "Hàng đơn vị 4 không trừ được 8 thì mượn 1 chục. Nhớ trả 1 vào hàng chục của số trừ.",
+        "explain": "14 − 8 = 6. 1 thêm 1 là 2, 3 − 2 = 1. 6 − 2 = 4 → 416. Thử lại: 416 + 218 = 634.",
+        "difficulty": 2,
+        "skill": "dat-tinh-co-nho",
+        "theoryId": "toan-dat-tinh-thu-lai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q024"
+      },
+      {
+        "q": "46 × 7 = ?",
+        "choices": [
+          "282",
+          "322",
+          "312",
+          "422"
+        ],
+        "a": 1,
+        "hint": "Nhân hàng đơn vị trước, nhớ phần chục rồi cộng vào tích hàng chục.",
+        "explain": "6 × 7 = 42, viết 2 nhớ 4. 4 × 7 = 28, thêm 4 là 32 → 322.",
+        "difficulty": 2,
+        "skill": "dat-tinh-co-nho",
+        "theoryId": "toan-dat-tinh-thu-lai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q025"
+      },
+      {
+        "q": "735 : 5 = ?",
+        "choices": [
+          "147",
+          "137",
+          "157",
+          "145"
+        ],
+        "a": 0,
+        "hint": "Chia lần lượt từ hàng trăm. Thử lại: Thương × 5 phải bằng 735.",
+        "explain": "7 : 5 = 1 dư 2. Hạ 3 được 23, 23 : 5 = 4 dư 3. Hạ 5 được 35, 35 : 5 = 7 → 147.",
+        "difficulty": 2,
+        "skill": "dat-tinh-co-nho",
+        "theoryId": "toan-dat-tinh-thu-lai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q026"
+      },
+      {
+        "q": "827 : 6 = ?",
+        "choices": [
+          "137 (dư 6)",
+          "136 (dư 11)",
+          "138",
+          "137 (dư 5)"
+        ],
+        "a": 3,
+        "hint": "Số dư luôn phải bé hơn số chia.",
+        "explain": "137 × 6 = 822, 827 − 822 = 5 → 137 dư 5. Số dư 6 hay 11 không bé hơn số chia nên sai.",
+        "difficulty": 3,
+        "skill": "dat-tinh-co-nho",
+        "theoryId": "toan-dat-tinh-thu-lai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q027"
+      },
+      {
+        "q": "Để thử lại phép tính 902 − 375 = 527, ta làm thế nào?",
+        "choices": [
+          "902 + 375",
+          "527 − 375",
+          "375 − 527",
+          "527 + 375"
+        ],
+        "a": 3,
+        "hint": "Muốn thử lại phép trừ, ta lấy hiệu cộng với số trừ.",
+        "explain": "Hiệu 527 cộng số trừ 375 phải bằng số bị trừ 902.",
+        "difficulty": 1,
+        "skill": "dat-tinh-co-nho",
+        "theoryId": "toan-dat-tinh-thu-lai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q028"
+      },
+      {
+        "q": "Có 845 quyển truyện, mỗi ngăn xếp được 6 quyển. Cần ít nhất bao nhiêu ngăn để xếp hết số truyện?",
+        "choices": [
+          "140 ngăn",
+          "139 ngăn",
+          "141 ngăn",
+          "142 ngăn"
+        ],
+        "a": 2,
+        "hint": "Chia xong nếu còn dư thì số truyện thừa cũng cần thêm một ngăn.",
+        "explain": "845 : 6 = 140 (dư 5). 140 ngăn chưa đủ, còn 5 quyển cần thêm 1 ngăn → 141 ngăn.",
+        "difficulty": 3,
+        "skill": "chia-du-thuc-te",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q029"
+      },
+      {
+        "q": "Có 58 m vải, mỗi bộ quần áo may hết 3 m. May được nhiều nhất bao nhiêu bộ và còn thừa mấy mét vải?",
+        "choices": [
+          "18 bộ, thừa 4 m",
+          "19 bộ, thừa 1 m",
+          "20 bộ, thừa 0 m",
+          "19 bộ, thừa 3 m"
+        ],
+        "a": 1,
+        "hint": "Lấy số mét vải chia cho số mét một bộ. Số dư phải bé hơn 3.",
+        "explain": "58 : 3 = 19 (dư 1) → 19 bộ, thừa 1 m.",
+        "difficulty": 2,
+        "skill": "chia-du-thuc-te",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q030"
+      },
+      {
+        "q": "Trong phép chia cho 8, số dư lớn nhất có thể là:",
+        "choices": [
+          "7",
+          "8",
+          "9",
+          "6"
+        ],
+        "a": 0,
+        "hint": "Số dư luôn bé hơn số chia.",
+        "explain": "Số dư bé hơn 8, lớn nhất là 7.",
+        "difficulty": 1,
+        "skill": "so-du",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q031"
+      },
+      {
+        "q": "Chia một số có ba chữ số có chữ số hàng trăm là 3 cho 4. Thương là số có mấy chữ số?",
+        "choices": [
+          "2 chữ số",
+          "1 chữ số",
+          "3 chữ số",
+          "4 chữ số"
+        ],
+        "a": 0,
+        "hint": "Hàng trăm 3 bé hơn 4 nên phải lấy hai chữ số đầu để chia.",
+        "explain": "Số đó từ 300 đến 399. 300 : 4 = 75, 399 : 4 = 99 (dư 3), nên thương luôn có 2 chữ số.",
+        "difficulty": 3,
+        "skill": "so-du",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q032"
+      },
+      {
+        "q": "Một phép chia có số chia là 7, thương là 108 và số dư là số dư lớn nhất có thể. Số bị chia là:",
+        "choices": [
+          "756",
+          "763",
+          "115",
+          "762"
+        ],
+        "a": 3,
+        "hint": "Số dư lớn nhất khi chia cho 7 là bao nhiêu? Số bị chia = Thương × Số chia + Số dư.",
+        "explain": "Số dư lớn nhất là 6. 108 × 7 + 6 = 756 + 6 = 762.",
+        "difficulty": 3,
+        "skill": "tim-so-bi-chia",
+        "theoryId": "toan-chia-co-du",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q033"
+      },
+      {
+        "q": "2000 g = … kg",
+        "choices": [
+          "20 kg",
+          "200 kg",
+          "2 kg",
+          "2000 kg"
+        ],
+        "a": 2,
+        "hint": "Nhớ 1 kg = 1000 g.",
+        "explain": "2000 g = 1000 g + 1000 g = 2 kg.",
+        "difficulty": 1,
+        "skill": "convert",
+        "theoryId": "toan-khoi-luong-dung-tich",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q034"
+      },
+      {
+        "q": "375 ml + 625 ml = ?",
+        "choices": [
+          "100 ml",
+          "1 l",
+          "10 l",
+          "1 l 100 ml"
+        ],
+        "a": 1,
+        "hint": "Cộng số mi-li-lít trước. Nhớ 1000 ml đổi ra bao nhiêu lít?",
+        "explain": "375 ml + 625 ml = 1000 ml = 1 l.",
+        "difficulty": 2,
+        "skill": "convert",
+        "theoryId": "toan-khoi-luong-dung-tich",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q035"
+      },
+      {
+        "q": "6 kg = … g",
+        "choices": [
+          "600 g",
+          "6000 g",
+          "60 g",
+          "60 000 g"
+        ],
+        "a": 1,
+        "hint": "1 kg = 1000 g, vậy 6 kg gấp 6 lần.",
+        "explain": "6 kg = 6 × 1000 g = 6000 g.",
+        "difficulty": 1,
+        "skill": "convert",
+        "theoryId": "toan-khoi-luong-dung-tich",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q036"
+      },
+      {
+        "q": "1/3 phút = … giây",
+        "choices": [
+          "20 giây",
+          "30 giây",
+          "3 giây",
+          "15 giây"
+        ],
+        "a": 0,
+        "hint": "1 phút = 60 giây. Một phần ba của 60 là bao nhiêu?",
+        "explain": "60 : 3 = 20, vậy 1/3 phút = 20 giây.",
+        "difficulty": 2,
+        "skill": "convert",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q037"
+      },
+      {
+        "q": "Điền dấu: 205 g × 5 … 1 kg",
+        "choices": [
+          "<",
+          "=",
+          "Không so sánh được",
+          ">"
+        ],
+        "a": 3,
+        "hint": "Tính 205 g × 5 rồi đổi 1 kg ra gam để so sánh.",
+        "explain": "205 g × 5 = 1025 g. 1 kg = 1000 g. 1025 g > 1000 g.",
+        "difficulty": 2,
+        "skill": "compare",
+        "theoryId": "toan-khoi-luong-dung-tich",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q038"
+      },
+      {
+        "q": "4 m 5 dm = … dm",
+        "choices": [
+          "405 dm",
+          "450 dm",
+          "45 dm",
+          "9 dm"
+        ],
+        "a": 2,
+        "hint": "1 m = 10 dm.",
+        "explain": "4 m = 40 dm, thêm 5 dm là 45 dm.",
+        "difficulty": 2,
+        "skill": "convert",
+        "theoryId": "toan-do-dai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q039"
+      },
+      {
+        "q": "2 dm 15 mm = … mm",
+        "choices": [
+          "2015 mm",
+          "35 mm",
+          "215 mm",
+          "2150 mm"
+        ],
+        "a": 2,
+        "hint": "1 dm = 100 mm.",
+        "explain": "2 dm = 200 mm, thêm 15 mm là 215 mm.",
+        "difficulty": 2,
+        "skill": "convert",
+        "theoryId": "toan-do-dai",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q040"
+      },
+      {
+        "q": "Nhiệt độ cơ thể của người khỏe mạnh khoảng:",
+        "choices": [
+          "100°C",
+          "37°C",
+          "0°C",
+          "45°C"
+        ],
+        "a": 1,
+        "hint": "Nước sôi ở 100°C, nước đá đang tan ở 0°C.",
+        "explain": "Người khỏe mạnh có nhiệt độ cơ thể khoảng 37°C.",
+        "difficulty": 1,
+        "skill": "convert",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q041"
+      },
+      {
+        "q": "5070 ml = ?",
+        "choices": [
+          "5 l 70 ml",
+          "50 l 70 ml",
+          "5 l 700 ml",
+          "57 l"
+        ],
+        "a": 0,
+        "hint": "Tách 5000 ml ra trước. 1000 ml = 1 l.",
+        "explain": "5070 ml = 5000 ml + 70 ml = 5 l 70 ml.",
+        "difficulty": 2,
+        "skill": "convert",
+        "theoryId": "toan-khoi-luong-dung-tich",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q042"
+      },
+      {
+        "q": "Lớp có 96 học sinh tham gia hội thao, trong đó 1/4 số học sinh thi bơi, còn lại thi chạy. Hỏi có bao nhiêu học sinh thi chạy?",
+        "choices": [
+          "24 học sinh",
+          "92 học sinh",
+          "100 học sinh",
+          "72 học sinh"
+        ],
+        "a": 3,
+        "hint": "Tìm 1/4 số học sinh trước. Đề hỏi số học sinh còn lại.",
+        "explain": "96 : 4 = 24 học sinh thi bơi. 96 − 24 = 72 học sinh thi chạy.",
+        "difficulty": 3,
+        "skill": "word-con-lai",
+        "theoryId": "toan-giai-toan-loi-van",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q043"
+      },
+      {
+        "q": "Có 7 con mèo đen. Số mèo trắng nhiều hơn số mèo đen 35 con. Hỏi số mèo trắng gấp mấy lần số mèo đen?",
+        "choices": [
+          "5 lần",
+          "35 lần",
+          "7 lần",
+          "6 lần"
+        ],
+        "a": 3,
+        "hint": "Tìm số mèo trắng trước, rồi lấy số lớn chia cho số bé.",
+        "explain": "Mèo trắng: 7 + 35 = 42 con. 42 : 7 = 6 lần.",
+        "difficulty": 3,
+        "skill": "word-gap-may-lan",
+        "theoryId": "toan-giai-toan-loi-van",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q044"
+      },
+      {
+        "q": "Cửa hàng có 315 quả cam. Sau khi bán, cửa hàng còn lại 5 quả. Hỏi số cam đã bán gấp mấy lần số cam còn lại?",
+        "choices": [
+          "63 lần",
+          "310 lần",
+          "62 lần",
+          "61 lần"
+        ],
+        "a": 2,
+        "hint": "Tìm số cam đã bán trước, rồi chia cho số cam còn lại.",
+        "explain": "Đã bán: 315 − 5 = 310 quả. 310 : 5 = 62 lần.",
+        "difficulty": 3,
+        "skill": "word-gap-may-lan",
+        "theoryId": "toan-giai-toan-loi-van",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q045"
+      },
+      {
+        "q": "Kho có 8 thùng nước, mỗi thùng 115 chai. Người ta chuyển đi 3 thùng. Hỏi kho còn lại bao nhiêu chai?",
+        "choices": [
+          "345 chai",
+          "575 chai",
+          "920 chai",
+          "565 chai"
+        ],
+        "a": 1,
+        "hint": "Còn lại mấy thùng? Rồi nhân với số chai một thùng.",
+        "explain": "Còn 8 − 3 = 5 thùng. 115 × 5 = 575 chai.",
+        "difficulty": 3,
+        "skill": "word-con-lai",
+        "theoryId": "toan-giai-toan-loi-van",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q046"
+      },
+      {
+        "q": "Giá thứ nhất có 36 quyển sách. Giá thứ hai có số sách gấp đôi giá thứ nhất. Hỏi cả hai giá có bao nhiêu quyển sách?",
+        "choices": [
+          "108 quyển",
+          "72 quyển",
+          "38 quyển",
+          "74 quyển"
+        ],
+        "a": 0,
+        "hint": "Gấp đôi là gấp lên 2 lần. Đề hỏi cả hai giá.",
+        "explain": "Giá thứ hai: 36 × 2 = 72 quyển. Cả hai giá: 36 + 72 = 108 quyển.",
+        "difficulty": 2,
+        "skill": "word-2step-gap-giam",
+        "theoryId": "toan-giai-toan-loi-van",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q047"
+      },
+      {
+        "q": "Kho thứ nhất có 132 kg gạo, kho thứ hai có số gạo gấp 4 lần kho thứ nhất. Hỏi cả hai kho có bao nhiêu ki-lô-gam gạo?",
+        "choices": [
+          "660 kg",
+          "528 kg",
+          "136 kg",
+          "396 kg"
+        ],
+        "a": 0,
+        "hint": "Tìm số gạo kho thứ hai trước, rồi cộng cả hai kho.",
+        "explain": "Kho thứ hai: 132 × 4 = 528 kg. Cả hai kho: 132 + 528 = 660 kg.",
+        "difficulty": 3,
+        "skill": "word-2step-gap-giam",
+        "theoryId": "toan-giai-toan-loi-van",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q048"
+      },
+      {
+        "q": "Cửa hàng có 450 kg gạo. Buổi sáng bán 4 bao, mỗi bao 25 kg. Buổi chiều bán 85 kg. Hỏi cửa hàng còn lại bao nhiêu ki-lô-gam gạo?",
+        "choices": [
+          "185 kg",
+          "365 kg",
+          "360 kg",
+          "265 kg"
+        ],
+        "a": 3,
+        "hint": "Tính số gạo bán buổi sáng, rồi số gạo bán cả ngày, rồi mới tìm phần còn lại.",
+        "explain": "Sáng: 25 × 4 = 100 kg. Cả ngày: 100 + 85 = 185 kg. Còn lại: 450 − 185 = 265 kg.",
+        "difficulty": 3,
+        "skill": "word-con-lai",
+        "theoryId": "toan-giai-toan-loi-van",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q049"
+      },
+      {
+        "q": "Hình tròn có bán kính 12 cm. Đường kính của hình tròn đó là:",
+        "choices": [
+          "6 cm",
+          "12 cm",
+          "24 cm",
+          "36 cm"
+        ],
+        "a": 2,
+        "hint": "Đường kính gấp 2 lần bán kính.",
+        "explain": "12 × 2 = 24 cm.",
+        "difficulty": 1,
+        "skill": "hinh-tron",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q050"
+      },
+      {
+        "q": "Hình tròn có đường kính 18 cm. Bán kính của hình tròn đó là:",
+        "choices": [
+          "36 cm",
+          "9 cm",
+          "18 cm",
+          "6 cm"
+        ],
+        "a": 1,
+        "hint": "Bán kính bằng một nửa đường kính.",
+        "explain": "18 : 2 = 9 cm.",
+        "difficulty": 1,
+        "skill": "hinh-tron",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q051"
+      },
+      {
+        "q": "Đoạn thẳng AB dài 48 cm. M là trung điểm của AB, N là trung điểm của AM. Đoạn AN dài:",
+        "choices": [
+          "24 cm",
+          "12 cm",
+          "6 cm",
+          "16 cm"
+        ],
+        "a": 1,
+        "hint": "Trung điểm chia đoạn thẳng thành hai phần bằng nhau. Tìm AM trước.",
+        "explain": "AM = 48 : 2 = 24 cm. AN = 24 : 2 = 12 cm.",
+        "difficulty": 3,
+        "skill": "trung-diem",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q052"
+      },
+      {
+        "q": "Khối hộp chữ nhật có bao nhiêu cạnh?",
+        "choices": [
+          "12 cạnh",
+          "6 cạnh",
+          "8 cạnh",
+          "10 cạnh"
+        ],
+        "a": 0,
+        "hint": "Đếm cạnh mặt trên, mặt dưới và các cạnh đứng.",
+        "explain": "Mặt trên 4 cạnh, mặt dưới 4 cạnh, 4 cạnh đứng: 12 cạnh. Khối hộp chữ nhật có 6 mặt và 8 đỉnh.",
+        "difficulty": 2,
+        "skill": "khoi-hinh",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q053"
+      },
+      {
+        "q": "Hình tròn thứ nhất có bán kính 4 cm. Hình tròn thứ hai có đường kính 10 cm. Hình tròn nào lớn hơn?",
+        "choices": [
+          "Hình tròn thứ nhất",
+          "Hai hình bằng nhau",
+          "Không so sánh được",
+          "Hình tròn thứ hai"
+        ],
+        "a": 3,
+        "hint": "Đổi về cùng một loại: tìm bán kính của hình tròn thứ hai rồi so sánh.",
+        "explain": "Hình tròn thứ hai có bán kính 10 : 2 = 5 cm. 5 cm > 4 cm nên hình tròn thứ hai lớn hơn.",
+        "difficulty": 2,
+        "skill": "hinh-tron",
+        "theoryId": "toan-hinh-tron-trung-diem",
+        "unit": "toan_on-thi-cuoi-hk1",
+        "source": "on-thi-cuoi-hk1-20261222",
+        "id": "toan_on-thi-cuoi-hk1_q054"
+      }
+    ]
+  }
+}
