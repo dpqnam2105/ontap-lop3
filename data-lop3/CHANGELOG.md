@@ -7,7 +7,7 @@ Ghi lại mỗi lần thêm/sửa câu hỏi. Mới nhất ở trên cùng.
 ---
 
 ## 2026-12-22 (Claude — lý thuyết Tiếng Anh quá khứ đơn; chờ Codex rà)
-- data/theory — nhóm mới "Quá khứ đơn" (tab Tiếng Anh, đầu danh sách), 3 bài: thêm -ed (4 cách viết), 60 động từ bất quy tắc theo danh sách cô (bảng động từ – quá khứ – nghĩa), phủ định didn't và câu hỏi Did…? / Wh- did…? / was–were. Nối câu luyện qua skill past-ed, past-time (35 câu), past-irregular (84), past-negative (15). Không thêm câu hỏi mới.
+- data/theory — nhóm mới "Quá khứ đơn" (tab Tiếng Anh, đầu danh sách), 3 bài: thêm -ed (4 cách viết), 60 động từ bất quy tắc theo danh sách cô (bảng động từ – quá khứ – nghĩa), phủ định didn't và câu hỏi Did…? / Wh- did…? / was–were. Nối câu luyện qua skill past-ed, past-time (35 câu), past-irregular (84), past-negative (15). Không thêm câu hỏi mới. Codex rà 22/12: sửa quy tắc gấp đôi phụ âm (một âm tiết; không gấp đôi w, x, y), ghi rõ sau did/didn't dùng nguyên mẫu, tách Who hỏi người làm (không did) với Who did, câu tự kiểm be thêm Yesterday, bảng chia 12 nhóm, nghĩa spend, cách đọc read. Codex duyệt.
 - Kho chưa có câu luyện câu hỏi Did…? / Wh- did…?: bài thứ 3 hiện chỉ luyện phần didn't.
 
 ## 2026-12-22 (Claude — bổ sung ôn thi cuối HK1 theo đối chiếu của Codex; chờ Codex rà)

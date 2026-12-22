@@ -1464,11 +1464,13 @@
       "title": "Quá khứ đơn: động từ có quy tắc (thêm -ed)",
       "book": "NIK3 Unit 3–4 · Quá khứ đơn",
       "rule": [
-        "Việc **đã xảy ra** (yesterday, last night, last week, two days ago…) thì động từ đổi sang **quá khứ**.",
+        "Việc **đã xảy ra** (yesterday, last night, last week, two days ago…): trong **câu khẳng định**, động từ chính dùng **dạng quá khứ**.",
         "Động từ có quy tắc: **thêm -ed**. play → play**ed**, watch → watch**ed**, wash → wash**ed**.",
         "Tận cùng **e**: chỉ thêm **-d**. smile → smile**d**, dance → dance**d**, like → like**d**.",
         "Phụ âm + **y**: đổi y thành **i** rồi thêm -ed. study → stud**ied**, carry → carr**ied**. Nguyên âm + y thì giữ y: play → play**ed**, stay → stay**ed**.",
-        "Một nguyên âm + một phụ âm ở cuối (từ ngắn): **gấp đôi** phụ âm. stop → sto**pped**, shop → sho**pped**, plan → pla**nned**."
+        "Động từ **một âm tiết**, tận cùng bằng **một nguyên âm rồi một phụ âm**: thường **gấp đôi** phụ âm cuối. stop → sto**pped**, plan → pla**nned**. **Không gấp đôi w, x, y**: snow → snow**ed**, fix → fix**ed**, play → play**ed**.",
+        "Từ nhiều âm tiết cần xét trọng âm, ví dụ open → open**ed**, visit → visit**ed** (không gấp đôi).",
+        "Sau **did / didn't**, động từ dùng **dạng nguyên mẫu**: I didn't **play** (không viết didn't played)."
       ],
       "examples": [
         "Yesterday I **played** football with my friends.",
@@ -1501,7 +1503,7 @@
             "stud**ied**, cr**ied**, carr**ied**"
           ],
           [
-            "stop, shop, plan",
+            "stop, shop, plan (một âm tiết)",
             "gấp đôi + ed",
             "sto**pped**, sho**pped**, pla**nned**"
           ]
@@ -1524,7 +1526,7 @@
           "why": "play có nguyên âm a đứng trước y nên giữ y, chỉ thêm -ed."
         }
       ],
-      "tip": "Thấy **yesterday, last, ago** là nhớ đổi động từ sang quá khứ. Viết xong, nhìn chữ cuối của động từ để chọn đúng cách thêm -ed.",
+      "tip": "Câu khẳng định có **yesterday, last, ago** thì đổi động từ sang quá khứ. Nhưng nếu câu có **did / didn't** thì động từ giữ nguyên mẫu.",
       "check": [
         {
           "q": "dance → ?",
@@ -1554,7 +1556,7 @@
       "rule": [
         "Động từ bất quy tắc **không thêm -ed**, mà có **dạng quá khứ riêng**: go → **went**, eat → **ate**.",
         "**be** có hai dạng: I / he / she / it → **was**; you / we / they → **were**.",
-        "Có động từ giữ nguyên chữ: cut → **cut**, put → **put**, hit → **hit**, read → **read** (đọc là /red/).",
+        "Có động từ giữ nguyên chữ: cut → **cut**, put → **put**, hit → **hit**, read → **read** (chữ giống nhau nhưng đọc khác: /riːd/ → /red/).",
         "Phải **học thuộc**. Mỗi ngày ôn một nhóm 5 động từ trong bảng."
       ],
       "examples": [
@@ -1572,6 +1574,11 @@
           "Nghĩa"
         ],
         "rows": [
+          [
+            "**Nhóm 1**",
+            "",
+            ""
+          ],
           [
             "be",
             "**was / were**",
@@ -1596,6 +1603,11 @@
             "build",
             "**built**",
             "xây"
+          ],
+          [
+            "**Nhóm 2**",
+            "",
+            ""
           ],
           [
             "buy",
@@ -1623,6 +1635,11 @@
             "có giá"
           ],
           [
+            "**Nhóm 3**",
+            "",
+            ""
+          ],
+          [
             "cut",
             "**cut**",
             "cắt"
@@ -1646,6 +1663,11 @@
             "eat",
             "**ate**",
             "ăn"
+          ],
+          [
+            "**Nhóm 4**",
+            "",
+            ""
           ],
           [
             "fall",
@@ -1673,6 +1695,11 @@
             "cho, tặng"
           ],
           [
+            "**Nhóm 5**",
+            "",
+            ""
+          ],
+          [
             "go",
             "**went**",
             "đi"
@@ -1696,6 +1723,11 @@
             "hit",
             "**hit**",
             "đánh, va vào"
+          ],
+          [
+            "**Nhóm 6**",
+            "",
+            ""
           ],
           [
             "hold",
@@ -1723,6 +1755,11 @@
             "rời đi"
           ],
           [
+            "**Nhóm 7**",
+            "",
+            ""
+          ],
+          [
             "let",
             "**let**",
             "để cho"
@@ -1748,6 +1785,11 @@
             "gặp"
           ],
           [
+            "**Nhóm 8**",
+            "",
+            ""
+          ],
+          [
             "pay",
             "**paid**",
             "trả tiền"
@@ -1758,8 +1800,8 @@
             "đặt, để"
           ],
           [
-            "read",
-            "**read**",
+            "read /riːd/",
+            "**read** /red/",
             "đọc"
           ],
           [
@@ -1771,6 +1813,11 @@
             "rise",
             "**rose**",
             "mọc lên"
+          ],
+          [
+            "**Nhóm 9**",
+            "",
+            ""
           ],
           [
             "run",
@@ -1798,6 +1845,11 @@
             "gửi"
           ],
           [
+            "**Nhóm 10**",
+            "",
+            ""
+          ],
+          [
             "set",
             "**set**",
             "đặt, sắp xếp"
@@ -1820,7 +1872,12 @@
           [
             "spend",
             "**spent**",
-            "tiêu, dành"
+            "tiêu (tiền), dành (thời gian)"
+          ],
+          [
+            "**Nhóm 11**",
+            "",
+            ""
           ],
           [
             "stand",
@@ -1846,6 +1903,11 @@
             "think",
             "**thought**",
             "nghĩ"
+          ],
+          [
+            "**Nhóm 12**",
+            "",
+            ""
           ],
           [
             "throw",
@@ -1898,7 +1960,7 @@
           "a": "bought"
         },
         {
-          "q": "They ___ (be) at the park.",
+          "q": "Yesterday, they ___ (be) at the park.",
           "a": "were"
         },
         {
@@ -1920,8 +1982,9 @@
       "rule": [
         "Câu phủ định: **didn't + động từ nguyên mẫu**. I **didn't go**. (không viết didn't went)",
         "Câu hỏi: **Did + người + động từ nguyên mẫu?** **Did** you **go** to the park?",
-        "Trả lời: **Yes, I did.** / **No, I didn't.** (không lặp lại động từ)",
-        "Câu hỏi có từ để hỏi: **What / Where / Who / When / Why / How + did + người + động từ nguyên mẫu?**",
+        "Trả lời ngắn: **Yes, I did.** / **No, I didn't.**",
+        "Câu hỏi có từ để hỏi: **What / Where / When / Why / How + did + người + động từ nguyên mẫu?**",
+        "Hỏi **ai làm** việc đó thì **không dùng did**: **Who played** football? (Ai đã chơi bóng?). Hỏi **người được** gặp, giúp… thì dùng did: **Who did** you **meet**? (Bạn đã gặp ai?)",
         "Với be thì không dùng did: **Was** it fun? – Yes, it **was**. / **Were** they happy? – No, they **weren't**."
       ],
       "examples": [
@@ -1978,7 +2041,7 @@
           "why": "Câu hỏi đã có did nên động từ để nguyên mẫu."
         }
       ],
-      "tip": "**did** đã mang nghĩa quá khứ rồi, nên động từ đi sau nó **luôn ở dạng nguyên mẫu**.",
+      "tip": "Sau trợ động từ **did / didn't**, động từ chính **luôn ở dạng nguyên mẫu**, vì did đã mang nghĩa quá khứ rồi.",
       "check": [
         {
           "q": "She didn't ___ (buy) the book.",
