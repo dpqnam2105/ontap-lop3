@@ -22,6 +22,9 @@ Ghi lại mỗi lần thêm/sửa câu hỏi. Mới nhất ở trên cùng.
 - Sửa theo Codex: q006 thêm "phép chia hết"; q005 giải thích 900 cũng tròn chục; q043 bỏ "Lớp có"; q032 đổi skill chia-dat-tinh, nối bài đặt tính; q037 ghi nguồn phạm vi (đề ôn của trường); cả lô gắn stage 3. Lý thuyết: tách quy tắc đặt tính theo cộng/trừ/nhân/chia; bài tính thuận tiện đổi lỗi mẫu; bài số có ba chữ số tách trường hợp có/không "khác nhau"; bài lời văn thêm điều kiện cho nhiều hơn/ít hơn và câu nhắc không chọn phép tính theo từ khóa. Codex rà lần 2: diễn đạt lại quy tắc trừ có nhớ và "cộng hai số". Codex duyệt.
 
 
+## 2026-12-06 (Claude — ôn thi HK1 theo đề cương trường; chờ Codex rà)
+- toan / so-den-100000 — +10 (q053–q062, GĐ1): đọc và viết số có ba chữ số, so sánh, số lớn nhất/bé nhất, số liền trước/sau. 52 → 62. Đáp án A/B/C/D: 3/2/2/3.
+
 ## 2026-12-01 (Claude — chia có dư, tham khảo dạng bài Eduten/Bebras; chờ Codex rà)
 - toan / nhan-chia-ngoai-bang — +10 (q047–q056, GĐ2): số dư lớn nhất, thương và số dư, tìm số bị chia khi có dư, bài chia đều có thừa. 46 → 56. Đáp án A/B/C/D: 16/13/14/13.
 
